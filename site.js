@@ -297,17 +297,23 @@ function render(){
   var cl = document.getElementById("contra-link"); if(CONTRA_LI){ cl.href = CONTRA_LI; cl.hidden = false; }
   document.getElementById("catnums").innerHTML = d.catn.map(function(r){ return '<div><div class="v">'+r[0]+'</div><div class="l">'+r[1]+'</div></div>'; }).join("");
   document.getElementById("roles").innerHTML = d.roles.map(function(r){ return '<span>'+r+'</span>'; }).join("");
-  document.querySelectorAll("[data-set-lang]").forEach(function(b){ b.setAttribute("aria-pressed", String(b.getAttribute("data-set-lang") === lang)); });
   document.querySelectorAll(".ab a").forEach(function(a){ a.setAttribute("aria-current", String(a.getAttribute("data-v") === variant)); });
 }
-function readHash(){}
-document.querySelectorAll("[data-set-lang]").forEach(function(b){
-  b.addEventListener("click", function(){ lang = b.getAttribute("data-set-lang"); try{ localStorage.setItem("rl-lang", lang); }catch(e){} render(); fitLens(); });
+/* Language links go to /, /en/ or /es/; remember the choice for the next visit */
+document.querySelectorAll("[data-set-lang]").forEach(function(a){
+  a.addEventListener("click", function(){ try{ localStorage.setItem("rl-lang", a.getAttribute("data-set-lang")); }catch(e){} });
 });
 (function(){
-  var l = null; try{ l = localStorage.getItem("rl-lang"); }catch(e){}
-  if(!l){ var n = (navigator.language||"pt").slice(0,2).toLowerCase(); l = n === "es" ? "es" : (n === "pt" ? "pt" : "en"); }
-  lang = T[l] ? l : "pt"; readHash(); render(); setTimeout(fitLens, 0);
+  /* Each page is pre-rendered in its language (see _build/build.js). The page language comes from <html lang>. */
+  var l = (document.documentElement.lang || "pt").slice(0,2);
+  lang = T[l] ? l : "pt";
+  /* On the home page only, a visitor who picked another language before is taken to that version.
+     Direct links to /en/ or /es/ are always respected, and crawlers keep no storage, so they are never redirected. */
+  var saved = null; try{ saved = localStorage.getItem("rl-lang"); }catch(e){}
+  var link = lang === "pt" && saved && saved !== "pt" && T[saved] ? document.querySelector('[data-set-lang="'+saved+'"]') : null;
+  if(link){ location.replace(link.href + location.hash); return; }
+  if(!document.getElementById("chapters").children.length) render();
+  setTimeout(fitLens, 0);
 })();
 
 
@@ -357,7 +363,7 @@ if(document.fonts && document.fonts.ready) document.fonts.ready.then(fitLens);
       sharp.src = c.toDataURL("image/jpeg",.9); sharp.classList.add("tinted");
     }catch(e){}
   };
-  src.src = "retrato.jpg";
+  src.src = sharp.currentSrc || sharp.src;
 })();
 (function(){
   var links = [].slice.call(document.querySelectorAll("nav a[href^='#']"));
