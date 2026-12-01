@@ -1,22 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Raquel Lemos</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Raquel Lemos · Produto e Tecnologia</title>
+<link rel="canonical" href="https://ofhs.com.br/">
+<meta name="theme-color" content="#F1ECE3">
+<meta property="og:url" content="https://ofhs.com.br/">
+<meta property="og:site_name" content="Raquel Lemos">
+<meta property="og:image" content="https://ofhs.com.br/retrato.jpg">
+<meta property="og:image:width" content="720">
+<meta property="og:image:height" content="960">
+<meta property="og:image:alt" content="Retrato de Raquel Lemos">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <meta property="og:type" content="website">
 <meta property="og:title" content="Raquel Lemos · Produto e Tecnologia">
 <meta property="og:description" content="Executiva de Produto e Tecnologia (CPTO e CPO). Estratégia de produto, engenharia, design e IA aplicada.">
 <meta property="og:locale" content="pt_BR">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141414'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23D7261E'/%3E%3C/svg%3E">
-<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F1ECE3'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23C8321F'/%3E%3C/svg%3E">
 <meta name="description" content="Raquel Lemos, executiva de Produto e Tecnologia (CPTO e CPO). Estratégia de produto, engenharia, design e IA aplicada: liderou 140 pessoas e 7 áreas, reportando ao CEO, e passou por duas aquisições.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@200;300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
 /* Layout: quiet asymmetric grid on pure white (ma: generous empty space), hairlines; red only where it marks something (periods, progress).
    Images and objects dissolve into blur at their lower edge. Single light theme by choice: white keeps text easy to read. */
 :root{
-  --white:#FFFFFF; --ink:#141414; --soft:#4A4A4A; --faint:#6E6E6E; --line:#E7E7E7; --mist:#F4F4F4; --red:#D7261E; --navy:#1E3F8A;
+  --white:#F1ECE3; --ink:#171615; --soft:#4D4842; --faint:#6A645B; --line:#DCD4C6; --mist:#E6DFD3; --red:#C8321F; --navy:#2F4A3A;
   --font:"Hanken Grotesk","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
   color-scheme:light;
 }
 *{box-sizing:border-box}
@@ -32,16 +49,21 @@ a{color:inherit}
 
 /* Header */
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--white)}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:rgba(255,255,255,.92);backdrop-filter:blur(8px)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:rgba(241,236,227,.92);backdrop-filter:blur(8px)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:22px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-size:14px;letter-spacing:.04em}
 .brand b{font-weight:600}
 nav{display:flex;gap:32px}
 nav a{text-decoration:none}
 nav a:hover{color:var(--ink)}
+nav a{position:relative;transition:color .2s}
+nav a::after{content:"";position:absolute;left:0;right:0;bottom:-7px;height:1px;background:var(--red);opacity:0;transform:scaleX(.4);transition:opacity .25s,transform .25s}
+nav a.on{color:var(--ink)}
+nav a.on::after{opacity:.75;transform:none}
 .lang{display:flex;gap:4px}
 .lang button{font:500 12px/1 var(--font);letter-spacing:.12em;padding:12px 12px;border:0;background:transparent;color:var(--faint);cursor:pointer;border-radius:999px}
-.lang button[aria-pressed="true"]{color:var(--ink);background:var(--mist)}
+.lang button[aria-pressed="true"]{color:#A8291A;background:rgba(200,50,31,.08);box-shadow:inset 0 0 0 1px rgba(200,50,31,.32)}
+.lang button:hover{color:var(--ink)}
 
 /* Hero */
 .hero{overflow-x:clip}
@@ -108,15 +130,28 @@ details.more[open] summary .pm::after{transform:rotate(0)}
 .more-body p{margin:0;color:var(--ink)}
 .more-body .lesson{border-left:1px solid var(--red);padding-left:18px;font-size:19px;font-weight:300;line-height:1.5}
 
-/* Problem and solution side by side: two joined panels that grow with their text (stacked on phones) */
-.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:44px;max-width:760px}
-.circle{min-width:0;padding:32px 32px 36px;display:flex;flex-direction:column;gap:12px}
+/* Problem and solution: two outlined circles that cross (fine line = problem, firm line = solution) */
+.chapter .wrap > div{container-type:inline-size}
+.pair{position:relative;display:flex;align-items:center;margin-top:44px;max-width:760px}
+.pair::after{content:"";position:absolute;left:376px;top:calc(50% + 83px);width:8px;height:8px;border-radius:50%;background:var(--red)}
+.circle{flex:none;width:400px;aspect-ratio:1;border-radius:50%;padding:0 70px;display:flex;flex-direction:column;justify-content:center;gap:10px}
 .circle h4{margin:0;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
-.circle p{margin:0;font-size:16px;line-height:1.65}
-.circle.prob{background:var(--ink);color:#F2F2F2;border-radius:20px 0 0 20px}
-.circle.prob h4{color:#C8C8C8}
-.circle.sol{background:var(--white);color:var(--ink);border:1px solid var(--line);border-left:0;border-radius:0 20px 20px 0}
+.circle p{margin:0;font-size:15px;line-height:1.55}
+.circle.prob{color:var(--soft);border:1px solid #C9C0B1}
+.circle.prob h4{color:var(--faint)}
+.circle.sol{margin-left:-40px;padding:0 62px 0 84px;color:var(--ink);border:1.5px solid var(--ink)}
 .circle.sol h4{color:var(--red)}
+/* Narrow column: circles become small marks beside the labels */
+@container (max-width:740px){
+  .pair{display:grid;grid-template-columns:1fr;gap:28px}
+  .pair::after{display:none}
+  .circle.prob,.circle.sol{width:auto;aspect-ratio:auto;border:0;border-radius:0;padding:0;margin:0;color:var(--ink)}
+  .circle p{font-size:16px;line-height:1.65}
+  .circle h4{display:flex;align-items:center;gap:12px}
+  .circle h4::before{content:"";flex:none;width:16px;height:16px;border-radius:50%;box-sizing:border-box}
+  .prob h4::before{border:1px solid #B9B0A2}
+  .sol h4::before{border:1.5px solid var(--ink)}
+}
 
 .takeaway{margin:36px 0 0;max-width:640px}
 .takeaway h4{margin:0 0 8px;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
@@ -162,6 +197,7 @@ details.co .co-body a{display:inline-block;margin-top:14px;font-size:14px;letter
 .proof a[hidden]{display:none}
 .proof .pd{max-width:62ch}
 .proof .pd a{display:inline;margin-top:0;letter-spacing:0;font-size:inherit}
+.nw{white-space:nowrap}
 .mini{list-style:none;margin:14px 0 0;padding:0;max-width:62ch}
 .mini li{position:relative;padding-left:18px;color:var(--soft);font-size:16px;line-height:1.6}
 .mini li + li{margin-top:6px}
@@ -201,6 +237,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
   header .wrap{flex-wrap:wrap;row-gap:4px;padding-block:14px 10px}
   nav{order:3;width:100%;gap:22px;padding-top:6px;border-top:1px solid var(--line)}
   nav a{padding-block:10px}
+  nav a::after{bottom:4px}
   .hero .wrap{padding-block:56px 80px}
   .chapter .wrap{grid-template-columns:1fr;gap:28px;padding-block:56px}
   .chapter .side,.next .side,.bg .side,.contact .side,.about .side{display:none}
@@ -224,10 +261,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
   .creds{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
   .scope{padding:24px 22px 28px;border-radius:16px}
   .next .cols{grid-template-columns:1fr}
-  .pair{grid-template-columns:1fr}
-  .circle{padding:24px 22px 28px}
-  .circle.prob{border-radius:16px 16px 0 0}
-  .circle.sol{border:1px solid var(--line);border-top:0;border-radius:0 0 16px 16px}
 }
 @media (max-width:480px){
   nav{gap:14px}
@@ -237,9 +270,28 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
   .lens-photo{width:120px!important}
   .lens figcaption{margin-top:0}
 }
+/* Copan: Newsreader on titles, mono on labels, modernist curves in the hero */
+.hero h1,.chapter h2,.about h2,.contact h2,.next h2,.scope h3{font-family:var(--serif);font-weight:300;letter-spacing:-.012em}
+.hero h1{font-size:clamp(42px,5.6vw,74px);line-height:1.06}
+.contact h2{font-size:clamp(42px,5.6vw,74px);line-height:1.06}
+.chapter h2,.about h2,.next h2{font-size:clamp(32px,3.9vw,48px);line-height:1.1}
+.hero h1 b,.chapter h2 b,.about h2 b,.contact h2 b,.next h2 b,.scope h3 b{font-weight:400;color:var(--navy)}
+.nums .v{font-family:var(--serif);font-weight:300;letter-spacing:-.01em}
+.creds b{font-family:var(--serif);font-weight:400;font-size:24px;letter-spacing:0}
+.quote blockquote,.more-body .lesson,.takeaway p{font-family:var(--serif);font-weight:300;font-size:21px;line-height:1.45}
+.label,.chapter .side,.about .side,.next .side,.counter,.nums-h,.bg h3,.lens figcaption,footer .wrap,.scope .sk,.more-body h4,.takeaway h4,.circle h4,.principles .n,.roles span{font-family:var(--mono);letter-spacing:.06em}
+.label,.nums-h,.bg h3,.lens figcaption,.scope .sk,.more-body h4,.takeaway h4,.circle h4,.chapter .side,.about .side,.next .side,.roles span{font-size:11.5px;font-weight:400}
+.hero{position:relative}
+.copan{position:absolute;right:max(0px,calc((100vw - 1160px)/2 - 40px));top:72px;width:300px;height:420px;pointer-events:none}
+.copan path{fill:none;stroke:var(--ink);stroke-width:1;vector-effect:non-scaling-stroke}
+.hero .wrap > div{position:relative;z-index:1}
+footer{border-bottom:14px solid var(--navy)}
+@media (max-width:1100px){.copan{width:220px;opacity:.55}}
+@media (max-width:760px){.copan{display:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
-
+</head>
+<body>
 <header>
   <div class="wrap">
     <a class="brand" href="#top"><span class="dot" aria-hidden="true"></span><span>Raquel <b>Lemos</b></span></a>
@@ -259,6 +311,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
 
 <main id="top">
 <section class="hero">
+  <svg class="copan" viewBox="0 0 300 420" aria-hidden="true" focusable="false">
+    <path d="M300 18 C190 46 190 128 300 156"/><path d="M300 52 C226 72 226 120 300 140"/>
+    <path d="M300 186 C170 218 170 318 300 352"/><path d="M300 222 C210 246 210 300 300 324"/><path d="M300 254 C252 266 252 290 300 300"/>
+    <circle cx="214" cy="392" r="7" fill="#C8321F"/>
+  </svg>
   <div class="wrap">
     <div>
       <div class="label"><span data-i="hero.role"></span></div>
@@ -343,7 +400,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
       <div class="actions">
         <a class="btn dark" href="https://www.linkedin.com/in/ofhelia/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
       </div>
-      <p class="note" data-i="contact.langs"></p>
     </div>
     <figure class="lens">
       <div class="lens-photo">
@@ -359,373 +415,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
 
 <footer><div class="wrap"><span>© 2026 Raquel Lemos</span><span data-i="footer"></span></div></footer>
 
-
-<script>
-var T = {
-pt:{
- "nav.about":"Sobre","nav.ch":"Capítulos","nav.next":"Próximo","nav.contact":"Contato",
- "hero.role":"Executiva de Produto &amp; Tecnologia · CPTO",
- "hero.title":"Complexidade vira <b>clareza</b><span class=\"period\">.</span>",
- "hero.lede":"Transformo a estratégia da empresa em operação que entrega: organizo Produto, Design, Tecnologia e Dados para que o negócio receba o que espera, com previsibilidade.",
- "creds":[["CPTO","reportando ao CEO"],["140 pessoas","sob minha liderança"],["7 áreas","de Produto a Engenharia, Dados e Delivery"],["2 aquisições","Handmade pela Thoughtworks e Rethink pela Framework"]],
- "hero.cta":"Ver capítulos",
- "sect.about":"Quem sou",
- "about.title":"Liderança que <b>constrói junto</b>",
- "about.origin":"Comecei na comunicação, em 2010, liderando o digital quando ele ainda era um mundo à parte do offline. Isso me colocou em projetos digitais e em contato constante com tecnologia. Quando o mercado passou a separar projeto de produto, percebi que já fazia produto havia anos. A passagem para Produto e Tecnologia foi natural. São 16 anos de carreira, 9 deles em contextos de alta complexidade.",
- "about.self":"Sou minimalista, na vida e no trabalho: gosto do que é claro, organizado e objetivo. Leio, caminho, e a música é uma constante. Gosto de experimentar e de aprender construindo com as próprias mãos, o mesmo impulso que me leva a estudar tecnologia a fundo: entender como se faz para decidir sabendo o que custa.",
- "about.leadH":"Como lidero",
- "pr":[["Confiança de mão dupla","Combino franqueza com cada líder desde o início e peço feedback com a mesma clareza com que dou."],["Líderes como hubs","Conheço a fundo quem responde a mim, e cada líder conhece o próprio time: é assim que acompanho mais de cem pessoas."],["Decisão difícil faz parte do trabalho","Trocas de liderança e reestruturações fazem parte do cargo: decido com contexto, sem adiar, e explico o porquê."]],
- "sect.ch":"Capítulos · a complexidade cresce","sect.next":"Próximo capítulo","sect.bg":"Formação e clientes",
- "more":"Ler o case","h.ctx":"Contexto","h.dec":"A decisão","h.phase":"Na mesma fase","h.lesson":"O que ficou","h.prob":"Problema","h.sol":"Solução","h.res":"Resultado","h.scale":"Escala",
- "next.side":"Capítulo 06 · Próximo","next.when":"2027 →",
- "next.title":"Produto e Tecnologia, com <b>IA dentro</b>",
- "next.summary":"Próximo passo: liderar Produto e Tecnologia juntos, como CPO ou CPTO. A IA não é uma área à parte: já mudou como os times trabalham e já é o core dos produtos que importam.",
- "next.opsH":"IA na operação","next.ops":"Automação e agentes dentro de como os times descobrem, decidem e entregam. Com governança e métricas claras.",
- "next.coreH":"IA no core do produto","next.core":"Quando a IA é o valor entregue ao cliente. O trabalho segue o mesmo: escolher o problema certo, provar com dado e fazer com que quem usa sinta o resultado, não a tecnologia.",
- "p1.k":"Projeto autoral · IA no core · em construção","p1.t":"the cat &amp; co.: um produto de IA <b>feito à mão</b>","p1.d":"Um app de saúde preventiva para gatos em que a IA é o próprio produto: traduz os sinais do gato para o tutor antes que virem emergência e prepara um resumo para o veterinário, sem diagnosticar. <a href=\"https://www.linkedin.com/in/diegoaranha/\" target=\"_blank\" rel=\"noopener\">Diego Aranha</a> e eu estamos construindo a dois, sem time, da pesquisa ao produto. O projeto virou meu TCC do MBA: um plano de negócio com visão estratégica de 5 anos, para entender base de custos, viabilidade técnica, escala e parcerias.","catn":[["2026", "testes em casas com gatos"], ["2027", "venda de assinaturas"], ["2028", "escala"]],
- "p2.k":"Formação","p2.t":"MBA em IA e Dados","p2.d":"AI, Data Science &amp; Big Data na PUCRS, concluído em 2026.",
- "p3.k":"Cofundadora · 2025","p3.d":"Estúdio de tração itinerante que fundei em 2025 com <a href=\"https://www.linkedin.com/in/diegoaranha/\" target=\"_blank\" rel=\"noopener\">Diego Aranha</a> e <a href=\"https://www.linkedin.com/in/marcos-vianna/\" target=\"_blank\" rel=\"noopener\">Marcos Vianna</a> para qualificar as decisões de inovação de fundadores e CEOs. Sem sede fixa e com poucos projetos por ano, todos muito específicos, a Contra nasceu para pôr em prática o que acreditamos: estratégia e validação de ideias de negócio com a IA como meio, para chegar ao resultado com mais foco e eficiência. Enquanto estive na Rethink, atuei como advisor. Depois, apoiei diretamente em três frentes:<ul class=\"mini\"><li>Produtos com IA no núcleo: estratégia, arquitetura e escolha de modelos e ferramentas.</li><li>Leitura crítica de onde a IA de fato agrega, nas soluções e nos processos.</li><li>Aconselhamento a fundadores: proposta de valor, validação de ideias, tração, times e escala.</li></ul>",
- "roles":["CPO","CPTO","VP de Produto"],
- "bg.edu":"Formação","bg.clients":"Clientes · via Handmade, Thoughtworks e Rethink",
- "edu":[["MBA AI, Data Science &amp; Big Data","PUCRS · 2026"],["MBA Marketing Estratégico","USP · 2016"],["Comunicação Social","UFES · 2010"],["Idiomas","PT · EN · ES"]],
- "clients":[["Santander Esfera · Smiles · Gol","Loyalty e aviação"],["Google Pay · BV · Fibra · Santander","Bancos e pagamentos"],["Grupo Compass · Comgás · Compagas · Necta · Edge","Gás natural"],["Natura · Nestlé · Swift · OLX","Consumo e varejo"],["Grupo Emiliano · V3rso","Hospitalidade"],["Junto Seguros","Seguro garantia"],["Gerdau · Zenvia","Indústria e tecnologia"]],
- "contact.title":"Vamos <b>conversar</b><span class=\"period\">.</span>",
- "contact.copy":"Copiar e-mail","contact.copied":"Copiado","contact.sel":"Selecionado · ⌘C","contact.cv":"CV · em atualização",
- "contact.langs":"Conversas em português, inglês ou espanhol.","contact.caption":"Raquel Lemos · São Paulo","footer":"São Paulo, Brasil",
- "ab.a":"Resumo","ab.b":"Lado a lado",
- "ch":[
-  {side:"Capítulo 01 · Autoglass",k:["Autoglass","Coordenadora do Núcleo de Estratégia","2017 — 2019"],t:"Um canal que <b>não existia</b>",
-   s:"Coordenei o Núcleo de Estratégia da área comercial e respondia pelos produtos digitais: criei do zero o e-commerce B2C, reformulei o B2B e criei a plataforma de fidelidade.",
-   p:"A liderança duvidava: alguém compraria um parabrisa pela internet?",
-   o:"Propus seis meses de piloto em marketplaces, sem contratar. Com os dados, defendi o e-commerce próprio, e o MVP saiu em 5 meses.",
-   r:[["100%","da meta B2C no 1º ano"],["5 meses","da aprovação ao MVP"],["+16%","em vendas B2B"]],
-   ctx:"A empresa vendia bem por telefone e nas lojas, mas não tinha canal digital B2C. Peças grandes e uma compra que costuma pedir orientação técnica deixavam a dúvida em aberto.",
-   dec:"Em vez de pedir verba para um e-commerce, propus um piloto no Mercado Livre e na B2W em três regiões. Uma das primeiras vendas foi um parabrisa, e apareceu um público fora do radar: pequenas oficinas. Com evidência, aprovei o canal próprio e o time interno lançou o MVP sobre VTEX.",
-   l:"Dado convence. Mas é a narrativa que move a decisão."},
-  {side:"Capítulo 02 · Santander Esfera",k:["Santander Esfera","Lead PM e líder do time · Handmade","2019 — 2022"],t:"Um produto cheio de <b>regra</b>",
-   s:"Pela Handmade, transformei um programa de pontos passivo no primeiro clube de assinatura do Santander Esfera, lançado em 2020 com 4 planos, e liderei o time que seguiu no Esfera até 2022. Hoje o clube é o pilar de assinatura de um ecossistema com R$ 775 mi de lucro (2023).",
-   p:"Uma grande incerteza sobre qual deveria ser o formato do clube, benefícios em aberto e um time dividido entre duas empresas.",
-   o:"Testei com clientes formatos de plano, com foco em personalização, e a experiência de contratação, levei o estudo de preço e negociei o MVP item a item.",
-   r:[["1º","clube de assinatura e primeira receita recorrente do ecossistema"],["2","empresas num só time de produto, do discovery ao lançamento"]],
-   ctx:"O programa dependia da fatura do cartão e os pontos expiravam. A empresa queria assinatura, mas não sabia o que oferecer, a que preço, nem em que formato.",
-   dec:"Testei formatos de plano e a experiência de contratação com clientes antes de decidir escopo, apoiada num estudo de preço. Negociei com o tech lead o que era inegociável no dia 1 e incluí troca de plano no MVP.",
-   ph:{k:"De volta, pela Rethink · 2024",t:"App nativo e <b>design system</b>",d:"Quando o Santander quis trocar o app do Esfera por um WebView, meu time construiu o estudo técnico e de negócio: custo, segurança, comportamento do público e o valor de uma experiência personalizada no app. Apresentei à CEO e ao diretor de tecnologia: o app seguiu nativo e o Esfera ganhou um design system próprio."},
-   l:"Em produto financeiro, simplificar para o cliente é o trabalho mais difícil."},
-  {side:"Capítulo 03 · Handmade → Thoughtworks",k:["Handmade → Thoughtworks","Head de Design e Produto · Handmade","2022 — 2023"],t:"Duas empresas, uma <b>operação</b>",
-   s:"A aquisição da Handmade, consultoria brasileira de design, pela Thoughtworks, empresa global de tecnologia.",
-   p:"Uma consultoria de 55 pessoas, 42 delas sob minha liderança, entrando numa empresa global, com um choque cultural real. O risco era perder justamente quem carregava o conhecimento e o método.",
-   o:"Organizei o conhecimento de design e produto e cuidei da retenção das pessoas-chave. Na Thoughtworks, mantive a liderança do time, representei as comunidades de design e produto e assumi projetos complexos, como V3rso e Natura, para mostrar na prática que o caminho era a integração.",
-   r:[["80%","de retenção de pessoas-chave em 2 anos"],["42","pessoas sob minha liderança na integração"]],
-   ctx:"A Thoughtworks comprou a Handmade para fortalecer experiência do cliente, produto e design no Brasil.",
-   dec:"Fui uma das responsáveis pela transição: organizei o conhecimento de design e produto, traduzi nossos métodos para a nova estrutura e cuidei da permanência das pessoas-chave.",
-   a:["Ver o anúncio da aquisição","https://www.thoughtworks.com/pt-br/about-us/news/acquisitions/handmade"],
-   l:"Numa fusão, o que se compra são as pessoas e o jeito de trabalhar. Os dois precisam chegar inteiros."},
-  {side:"Capítulo 04 · V3rso",k:["V3rso · Grupo Emiliano","Head de Produto e Design · Thoughtworks","2022 — 2024"],t:"Uma tecnologia que precisa <b>sumir</b>",
-   s:"O ecossistema digital do primeiro tech boutique hotel do Brasil. Liderei a construção da plataforma, e a primeira unidade abriu em 2025, nos Jardins.",
-   p:"Reconhecimento facial, automação e app numa plataforma que precisava funcionar em 34 cidades.",
-   o:"Atuei como advisor do CEO: traduzi a visão de hotelaria em decisões de produto e fiz do negócio o critério das escolhas de tecnologia, com CEO e time na mesma página. A regra: se o hóspede precisar pensar, volta.",
-   r:[["4,7★","no Google na 1ª unidade"]],
-   sc:[["R$ 11 mi","de investimento em tecnologia"],["34","cidades no plano de expansão"]],
-   ctx:"Hotelaria de luxo é manual e cara de escalar. O Grupo Emiliano queria um hotel em que a tecnologia fosse a experiência, e já planejava dezenas de unidades.",
-   dec:"Respondi pelo produto e pelo design, dividindo as decisões com os líderes de Delivery e Tecnologia. Integramos serviços de terceiros numa plataforma única, fizemos do perfil do hóspede o dado central e tratamos replicabilidade como requisito do MVP.",
-   ph:{k:"Na mesma fase · Thoughtworks",t:"Head de Produto e Design <b>LATAM</b>",d:"Liderei as áreas de design e produto, com até 120 pessoas em contas enterprise de beleza, hospitalidade, bancos e indústria. Ao mesmo tempo, liderava projetos de alta complexidade, como V3rso e Natura, em conexão direta com Tecnologia.",
-     r:[["120","pessoas lideradas"],["+10–20","p.p. de NPS de clientes"],["+50%","de previsibilidade"],["−35%","de retrabalho e lead time"]]},
-   q:["A combinação entre automação e Inteligência Artificial cria uma nova fronteira para a personalização na hotelaria. No v3rso, essa tecnologia deixa de ser apenas funcional e passa a ser parte central da experiência do hóspede.","Gustavo Filgueiras, CEO do Grupo Emiliano e idealizador do v3rso"],
-   a:["Ver o case na Thoughtworks","https://www.thoughtworks.com/pt-br/clients/building-a-digital-first-model-for-luxury-hospitality"],
-   l:"Pensar na décima unidade enquanto se constrói a primeira muda todas as decisões."},
-  {side:"Capítulo 05 · Rethink",k:["Rethink by Framework","CPTO","2024 — 2026"],t:"Uma empresa <b>inteira</b>",
-   s:"Como CPTO, respondi por sete áreas e 83% da empresa, reportando ao CEO, e conduzi a operação durante a aquisição pela Framework Digital.",
-   p:"Projetos atrasados, qualidade em xeque e sete áreas, com cerca de 140 pessoas, sem uma estratégia que as conectasse.",
-   o:"Traduzi a visão do CEO numa estratégia única, padronizei qualidade e segurança, levei IA para a operação com um lab que uniu Design, Produto e Tecnologia e formei as lideranças que passaram a sustentá-la.",
-   r:[["85%","projetos no prazo, antes 45%"],["−70%","incidentes críticos"],["4,5","NPS de clientes, antes 3,0"],["+23%","em renovação"]],
-   ctx:"Produto, Design, Dados, Delivery, Engenharia, Arquitetura e Qualidade. Responsabilidade sobre o faturamento via projetos e as alavancas do valuation.",
-   dec:"Conectei as áreas técnicas a Produto, Design e Dados numa estratégia única, desenvolvi lideranças intermediárias e reduzi custos operacionais em 20%.",
-   ph:{k:"Na mesma fase · 2025",t:"A aquisição pela <b>Framework</b>",d:"A Framework Digital comprou a Rethink em busca de posicionamento estratégico e presença em São Paulo. Levei os indicadores, ajustei as metas financeiras e de eficiência e executei a integração, mantendo as pessoas-chave."},
-   l:"Resultado sustentável vem de clareza."}
- ]},
-en:{
- "nav.about":"About","nav.ch":"Chapters","nav.next":"Next","nav.contact":"Contact",
- "hero.role":"Product &amp; Technology Executive · CPTO",
- "hero.title":"Complexity into <b>clarity</b><span class=\"period\">.</span>",
- "hero.lede":"I turn company strategy into an operation that delivers: I organize Product, Design, Technology and Data so the business gets what it expects, predictably.",
- "creds":[["CPTO","reporting to the CEO"],["140 people","under my leadership"],["7 areas","from Product to Engineering, Data and Delivery"],["2 acquisitions","Handmade by Thoughtworks and Rethink by Framework"]],
- "hero.cta":"See chapters",
- "sect.about":"About",
- "about.title":"Leadership that <b>builds alongside</b>",
- "about.origin":"I started in communications in 2010, leading digital when it was still a world apart from offline. That put me in digital projects and in constant contact with technology. When the market began to separate projects from products, I realized I had been doing product for years. The move into Product and Technology was a natural one. That's a 16-year career, 9 of those years in highly complex contexts.",
- "about.self":"I'm a minimalist, in life and at work: I like what is clear, organized and objective. I read, I walk, and music is a constant. I like to experiment and to learn by building things with my own hands, the same drive that leads me to study technology in depth: understanding how it's made, so I can decide knowing what it costs.",
- "about.leadH":"How I lead",
- "pr":[["Two-way trust","I agree on candor with each leader from the start and ask for feedback as clearly as I give it."],["Leaders as hubs","I know the people who report to me in depth, and each leader knows their own team: that's how I follow more than a hundred people."],["Hard decisions come with the job","Leadership changes and restructurings are part of the role: I decide with context, without delay, and explain why."]],
- "sect.ch":"Chapters · complexity grows","sect.next":"Next chapter","sect.bg":"Education and clients",
- "more":"Read the case","h.ctx":"Context","h.dec":"The decision","h.phase":"Same period","h.lesson":"What stayed","h.prob":"Problem","h.sol":"Solution","h.res":"Result","h.scale":"Scale",
- "next.side":"Chapter 06 · Next","next.when":"2027 →",
- "next.title":"Product and Technology, with <b>AI inside</b>",
- "next.summary":"Next step: leading Product and Technology together, as CPO or CPTO. AI is not a separate department: it has already changed how teams work and is already the core of the products that matter.",
- "next.opsH":"AI in operations","next.ops":"Automation and agents inside how teams discover, decide and deliver. With clear governance and metrics.",
- "next.coreH":"AI at the product core","next.core":"When AI is the value delivered to the customer. The job stays the same: pick the right problem, prove it with data and make the user feel the result, not the technology.",
- "p1.k":"Own project · AI at the core · in progress","p1.t":"the cat &amp; co.: an AI product <b>built by hand</b>","p1.d":"A preventive health app for cats where AI is the product itself: it translates the cat's signals for the owner before they become an emergency and prepares a summary for the vet, without diagnosing. <a href=\"https://www.linkedin.com/in/diegoaranha/\" target=\"_blank\" rel=\"noopener\">Diego Aranha</a> and I are building it ourselves, with no team, from research to product. The project became my MBA capstone: a business plan with a 5-year strategic view, to understand the cost base, technical feasibility, scale and partnerships.","catn":[["2026", "in-home tests with cats"], ["2027", "subscription sales"], ["2028", "scale"]],
- "p2.k":"Education","p2.t":"MBA in AI and Data","p2.d":"AI, Data Science &amp; Big Data at PUCRS, completed in 2026.",
- "p3.k":"Co-founder · 2025","p3.d":"An itinerant traction studio I founded in 2025 with <a href=\"https://www.linkedin.com/in/diegoaranha/\" target=\"_blank\" rel=\"noopener\">Diego Aranha</a> and <a href=\"https://www.linkedin.com/in/marcos-vianna/\" target=\"_blank\" rel=\"noopener\">Marcos Vianna</a> to sharpen the innovation decisions of founders and CEOs. With no fixed base and only a few, very specific projects a year, Contra was created to put into practice what we believe in: strategy and business-idea validation with AI as the means, reaching results with more focus and efficiency. While at Rethink, I acted as an advisor. Afterwards, I worked hands-on across three fronts:<ul class=\"mini\"><li>AI-native products: strategy, architecture and the choice of models and tools.</li><li>A critical read of where AI truly adds value, in solutions and in processes.</li><li>Advice to founders: value proposition, idea validation, traction, teams and scale.</li></ul>",
- "roles":["CPO","CPTO","VP of Product"],
- "bg.edu":"Education","bg.clients":"Clients · via Handmade, Thoughtworks and Rethink",
- "edu":[["MBA AI, Data Science &amp; Big Data","PUCRS · 2026"],["MBA Strategic Marketing","USP · 2016"],["BA in Social Communication","UFES · 2010"],["Languages","PT · EN · ES"]],
- "clients":[["Santander Esfera · Smiles · Gol","Loyalty and aviation"],["Google Pay · BV · Fibra · Santander","Banking and payments"],["Grupo Compass · Comgás · Compagas · Necta · Edge","Natural gas"],["Natura · Nestlé · Swift · OLX","Consumer and retail"],["Grupo Emiliano · V3rso","Hospitality"],["Junto Seguros","Surety insurance"],["Gerdau · Zenvia","Industry and technology"]],
- "contact.title":"Let's <b>talk</b><span class=\"period\">.</span>",
- "contact.copy":"Copy email","contact.copied":"Copied","contact.sel":"Selected · ⌘C","contact.cv":"CV · being updated",
- "contact.langs":"Happy to talk in Portuguese, English or Spanish.","contact.caption":"Raquel Lemos · São Paulo","footer":"São Paulo, Brazil",
- "ab.a":"Summary","ab.b":"Side by side",
- "ch":[
-  {side:"Chapter 01 · Autoglass",k:["Autoglass","Strategy Unit Coordinator","2017 — 2019"],t:"A channel that <b>didn't exist</b>",
-   s:"I coordinated the commercial Strategy Unit and owned the digital products: I built B2C e-commerce from scratch, rebuilt the B2B channel and created the loyalty platform.",
-   p:"Leadership doubted it: would anyone buy a windshield online?",
-   o:"I proposed a six-month marketplace pilot with no new hires. With the data, I made the case for our own e-commerce, and the MVP launched in 5 months.",
-   r:[["100%","of the B2C target in year one"],["5 months","from approval to MVP"],["+16%","B2B sales"]],
-   ctx:"The company sold well by phone and in stores but had no B2C digital channel. Large parts and a purchase that usually needs technical advice kept the question open.",
-   dec:"Instead of asking for an e-commerce budget, I proposed a pilot on Mercado Livre and B2W in three regions. One of the first sales was a windshield, and an unexpected audience appeared: small repair shops. With evidence, I got our own channel approved and the in-house team launched the MVP on VTEX.",
-   l:"Data convinces. Narrative moves the decision."},
-  {side:"Chapter 02 · Santander Esfera",k:["Santander Esfera","Lead PM, then team lead · Handmade","2019 — 2022"],t:"A product full of <b>rules</b>",
-   s:"Through Handmade, I turned a passive points program into Santander Esfera's first subscription club, launched in 2020 with 4 plans, and then led the team that stayed on Esfera until 2022. The club is now the subscription pillar of an ecosystem with R$775M in net income (2023).",
-   p:"Deep uncertainty about what format the club should take, open benefits and a team split across two companies.",
-   o:"I tested plan formats with customers, focused on personalization, along with the sign-up experience, brought in the pricing study and negotiated the MVP item by item.",
-   r:[["1st","subscription club and first recurring revenue in the ecosystem"],["2","companies in one product team, from discovery to launch"]],
-   ctx:"The program depended on the credit card bill and points expired. The company wanted a subscription but didn't know what to offer, at what price, or in what format.",
-   dec:"I tested plan formats and the sign-up experience with customers before deciding scope, backed by a pricing study. I negotiated with the tech lead what was non-negotiable for day one and got plan changes into the MVP.",
-   ph:{k:"Back, via Rethink · 2024",t:"Native app and <b>design system</b>",d:"When Santander wanted to replace the Esfera app with a WebView, my team built the technical and business case: cost, security, audience behavior and the value of a personalized in-app experience. I presented it to the CEO and the technology director: the app stayed native and Esfera got its own design system."},
-   l:"In financial products, keeping it simple for the customer is the hardest work."},
-  {side:"Chapter 03 · Handmade → Thoughtworks",k:["Handmade → Thoughtworks","Head of Design and Product · Handmade","2022 — 2023"],t:"Two companies, one <b>operation</b>",
-   s:"Thoughtworks, a global technology company, acquiring Handmade, a Brazilian design consultancy.",
-   p:"A 55-person consultancy, 42 of them under my leadership, joining a global company, with a real culture shock. The risk was losing exactly the people who carried the knowledge and the method.",
-   o:"I organized design and product knowledge and looked after retaining key people. At Thoughtworks, I kept leading the team, represented the design and product communities and took on complex projects, such as V3rso and Natura, to show in practice that integration was the way forward.",
-   r:[["80%","key people retained over 2 years"],["42","people under my leadership in the integration"]],
-   ctx:"Thoughtworks acquired Handmade to strengthen customer experience, product and design in Brazil.",
-   dec:"I was one of the people responsible for the transition: I organized design and product knowledge, translated our methods into the new structure and looked after key people staying on.",
-   a:["See the acquisition announcement","https://www.thoughtworks.com/pt-br/about-us/news/acquisitions/handmade"],
-   l:"In a merger, what you buy is the people and the way they work. Both need to arrive intact."},
-  {side:"Chapter 04 · V3rso",k:["V3rso · Grupo Emiliano","Head of Product & Design · Thoughtworks","2022 — 2024"],t:"Technology that has to <b>disappear</b>",
-   s:"The digital ecosystem of Brazil's first tech boutique hotel. I led the build of the platform, and the first property opened in 2025 in Jardins, São Paulo.",
-   p:"Facial recognition, automation and an app on one platform that had to work in 34 cities.",
-   o:"I acted as the CEO's advisor: I turned his hospitality vision into product decisions and made the business the criterion for technology choices, keeping CEO and team on the same page. The rule: if the guest has to think, it goes back.",
-   r:[["4.7★","on Google at the first property"]],
-   sc:[["R$11M","technology investment"],["34","cities in the expansion plan"]],
-   ctx:"Luxury hospitality is manual and expensive to scale. Grupo Emiliano wanted a hotel where technology was the experience, and was already planning dozens of properties.",
-   dec:"I was accountable for product and design, sharing decisions with the Delivery and Technology leads. We integrated third-party services into one platform, made the guest profile the core data and treated replicability as an MVP requirement.",
-   ph:{k:"Same period · Thoughtworks",t:"Head of Product and Design <b>LATAM</b>",d:"I led the design and product areas, with up to 120 people on enterprise accounts in beauty, hospitality, banking and industry. At the same time, I led high-complexity projects, such as V3rso and Natura, working closely with Technology.",
-     r:[["120","people led"],["+10–20","p.p. client NPS"],["+50%","predictability"],["−35%","rework and lead time"]]},
-   q:["The combination of automation and Artificial Intelligence creates a new frontier for personalization in hospitality. At v3rso, this technology stops being merely functional and becomes a central part of the guest experience.","Gustavo Filgueiras, CEO of Grupo Emiliano and creator of v3rso · translated from Portuguese"],
-   a:["See the case on Thoughtworks","https://www.thoughtworks.com/clients/building-a-digital-first-model-for-luxury-hospitality"],
-   l:"Thinking about the tenth property while building the first changes every decision."},
-  {side:"Chapter 05 · Rethink",k:["Rethink by Framework","CPTO","2024 — 2026"],t:"An <b>entire</b> company",
-   s:"As CPTO, I was accountable for seven areas and 83% of the company, reporting to the CEO, and led the operation through the acquisition by Framework Digital.",
-   p:"Late projects, quality in question and seven areas, with about 140 people, without a strategy connecting them.",
-   o:"I translated the CEO's vision into one strategy, standardized quality and security, brought AI into the operation through a lab that joined Design, Product and Technology, and developed the leaders who came to sustain it.",
-   r:[["85%","on-time projects, up from 45%"],["−70%","critical incidents"],["4.5","client NPS, up from 3.0"],["+23%","renewals"]],
-   ctx:"Product, Design, Data, Delivery, Engineering, Architecture and Quality. Accountable for project revenue and the levers behind valuation.",
-   dec:"I connected the technical areas with Product, Design and Data in one strategy, developed mid-level leaders and cut operating costs by 20%.",
-   ph:{k:"Same period · 2025",t:"The acquisition by <b>Framework</b>",d:"Framework Digital bought Rethink for a strategic positioning and a presence in São Paulo. I brought the indicators, adjusted the financial and efficiency targets and ran the integration, keeping key people."},
-   l:"Sustainable results come from clarity."}
- ]},
-es:{
- "nav.about":"Sobre mí","nav.ch":"Capítulos","nav.next":"Próximo","nav.contact":"Contacto",
- "hero.role":"Ejecutiva de Producto y Tecnología · CPTO",
- "hero.title":"Complejidad en <b>claridad</b><span class=\"period\">.</span>",
- "hero.lede":"Transformo la estrategia de la empresa en una operación que entrega: organizo Producto, Diseño, Tecnología y Datos para que el negocio reciba lo que espera, con previsibilidad.",
- "creds":[["CPTO","reportando al CEO"],["140 personas","bajo mi liderazgo"],["7 áreas","de Producto a Ingeniería, Datos y Delivery"],["2 adquisiciones","Handmade por Thoughtworks y Rethink por Framework"]],
- "hero.cta":"Ver capítulos",
- "sect.about":"Quién soy",
- "about.title":"Liderazgo que <b>construye junto</b>",
- "about.origin":"Empecé en la comunicación, en 2010, liderando lo digital cuando todavía era un mundo aparte del offline. Eso me llevó a proyectos digitales y a un contacto constante con la tecnología. Cuando el mercado empezó a separar proyecto de producto, me di cuenta de que ya hacía producto desde hacía años. El paso a Producto y Tecnología fue natural. Son 16 años de carrera, 9 de ellos en contextos de alta complejidad.",
- "about.self":"Soy minimalista, en la vida y en el trabajo: me gusta lo claro, ordenado y objetivo. Leo, camino, y la música es una constante. Me gusta experimentar y aprender construyendo con mis propias manos, el mismo impulso que me lleva a estudiar tecnología a fondo: entender cómo se hace para decidir sabiendo lo que cuesta.",
- "about.leadH":"Cómo lidero",
- "pr":[["Confianza de doble vía","Acuerdo franqueza con cada líder desde el inicio y pido feedback con la misma claridad con la que lo doy."],["Líderes como hubs","Conozco a fondo a quienes me reportan, y cada líder conoce a su equipo: así acompaño a más de cien personas."],["La decisión difícil es parte del trabajo","Los cambios de liderazgo y las reestructuraciones son parte del cargo: decido con contexto, sin postergar, y explico el porqué."]],
- "sect.ch":"Capítulos · la complejidad crece","sect.next":"Próximo capítulo","sect.bg":"Formación y clientes",
- "more":"Leer el caso","h.ctx":"Contexto","h.dec":"La decisión","h.phase":"En la misma etapa","h.lesson":"Lo que quedó","h.prob":"Problema","h.sol":"Solución","h.res":"Resultado","h.scale":"Escala",
- "next.side":"Capítulo 06 · Próximo","next.when":"2027 →",
- "next.title":"Producto y Tecnología, con <b>IA adentro</b>",
- "next.summary":"Próximo paso: liderar Producto y Tecnología juntos, como CPO o CPTO. La IA no es un área aparte: ya cambió cómo trabajan los equipos y ya es el core de los productos que importan.",
- "next.opsH":"IA en la operación","next.ops":"Automatización y agentes dentro de cómo los equipos descubren, deciden y entregan. Con gobernanza y métricas claras.",
- "next.coreH":"IA en el core del producto","next.core":"Cuando la IA es el valor entregado al cliente. El trabajo es el mismo: elegir el problema correcto, probarlo con datos y hacer que quien la usa sienta el resultado, no la tecnología.",
- "p1.k":"Proyecto propio · IA en el core · en construcción","p1.t":"the cat &amp; co.: un producto de IA <b>hecho a mano</b>","p1.d":"Una app de salud preventiva para gatos en la que la IA es el propio producto: traduce las señales del gato para el tutor antes de que se vuelvan una emergencia y prepara un resumen para el veterinario, sin diagnosticar. <a href=\"https://www.linkedin.com/in/diegoaranha/\" target=\"_blank\" rel=\"noopener\">Diego Aranha</a> y yo la estamos construyendo entre los dos, sin equipo, de la investigación al producto. El proyecto se convirtió en mi trabajo final del MBA: un plan de negocio con visión estratégica a 5 años, para entender la base de costos, la viabilidad técnica, la escala y las alianzas.","catn":[["2026", "pruebas en hogares con gatos"], ["2027", "venta de suscripciones"], ["2028", "escala"]],
- "p2.k":"Formación","p2.t":"MBA en IA y Datos","p2.d":"AI, Data Science &amp; Big Data en PUCRS, concluido en 2026.",
- "p3.k":"Cofundadora · 2025","p3.d":"Estudio de tracción itinerante que fundé en 2025 con <a href=\"https://www.linkedin.com/in/diegoaranha/\" target=\"_blank\" rel=\"noopener\">Diego Aranha</a> y <a href=\"https://www.linkedin.com/in/marcos-vianna/\" target=\"_blank\" rel=\"noopener\">Marcos Vianna</a> para cualificar las decisiones de innovación de fundadores y CEOs. Sin sede fija y con pocos proyectos al año, todos muy específicos, Contra nació para poner en práctica lo que creemos: estrategia y validación de ideas de negocio con la IA como medio, para llegar al resultado con más foco y eficiencia. Mientras estuve en Rethink, actué como advisor. Después, apoyé directamente en tres frentes:<ul class=\"mini\"><li>Productos con IA en el núcleo: estrategia, arquitectura y elección de modelos y herramientas.</li><li>Lectura crítica de dónde la IA realmente aporta, en las soluciones y en los procesos.</li><li>Asesoría a fundadores: propuesta de valor, validación de ideas, tracción, equipos y escala.</li></ul>",
- "roles":["CPO","CPTO","VP de Producto"],
- "bg.edu":"Formación","bg.clients":"Clientes · vía Handmade, Thoughtworks y Rethink",
- "edu":[["MBA AI, Data Science &amp; Big Data","PUCRS · 2026"],["MBA Marketing Estratégico","USP · 2016"],["Comunicación Social","UFES · 2010"],["Idiomas","PT · EN · ES"]],
- "clients":[["Santander Esfera · Smiles · Gol","Loyalty y aviación"],["Google Pay · BV · Fibra · Santander","Bancos y pagos"],["Grupo Compass · Comgás · Compagas · Necta · Edge","Gas natural"],["Natura · Nestlé · Swift · OLX","Consumo y retail"],["Grupo Emiliano · V3rso","Hotelería"],["Junto Seguros","Seguro de caución"],["Gerdau · Zenvia","Industria y tecnología"]],
- "contact.title":"<b>Hablemos</b><span class=\"period\">.</span>",
- "contact.copy":"Copiar e-mail","contact.copied":"Copiado","contact.sel":"Seleccionado · ⌘C","contact.cv":"CV · en actualización",
- "contact.langs":"Conversaciones en portugués, inglés o español.","contact.caption":"Raquel Lemos · São Paulo","footer":"São Paulo, Brasil",
- "ab.a":"Resumen","ab.b":"Lado a lado",
- "ch":[
-  {side:"Capítulo 01 · Autoglass",k:["Autoglass","Coordinadora del Núcleo de Estrategia","2017 — 2019"],t:"Un canal que <b>no existía</b>",
-   s:"Coordiné el Núcleo de Estrategia del área comercial y respondía por los productos digitales: creé desde cero el e-commerce B2C, reformulé el B2B y creé la plataforma de fidelización.",
-   p:"El liderazgo dudaba: ¿alguien compraría un parabrisas por internet?",
-   o:"Propuse seis meses de piloto en marketplaces, sin contratar. Con los datos, defendí el e-commerce propio, y el MVP salió en 5 meses.",
-   r:[["100%","de la meta B2C en el 1.er año"],["5 meses","de la aprobación al MVP"],["+16%","en ventas B2B"]],
-   ctx:"La empresa vendía bien por teléfono y en tiendas, pero no tenía canal digital B2C. Piezas grandes y una compra que suele pedir orientación técnica dejaban la duda abierta.",
-   dec:"En lugar de pedir presupuesto para un e-commerce, propuse un piloto en Mercado Livre y B2W en tres regiones. Una de las primeras ventas fue un parabrisas, y apareció un público fuera del radar: pequeños talleres. Con evidencia, aprobé el canal propio y el equipo interno lanzó el MVP sobre VTEX.",
-   l:"Los datos convencen. La narrativa mueve la decisión."},
-  {side:"Capítulo 02 · Santander Esfera",k:["Santander Esfera","Lead PM y líder del equipo · Handmade","2019 — 2022"],t:"Un producto lleno de <b>reglas</b>",
-   s:"Desde Handmade, transformé un programa de puntos pasivo en el primer club de suscripción de Santander Esfera, lanzado en 2020 con 4 planes, y después lideré el equipo que siguió en Esfera hasta 2022. Hoy el club es el pilar de suscripción de un ecosistema con R$ 775 M de utilidad (2023).",
-   p:"Una gran incertidumbre sobre cuál debía ser el formato del club, beneficios abiertos y un equipo dividido entre dos empresas.",
-   o:"Probé con clientes formatos de plan, con foco en personalización, y la experiencia de contratación, llevé el estudio de precio y negocié el MVP ítem por ítem.",
-   r:[["1.º","club de suscripción y primer ingreso recurrente del ecosistema"],["2","empresas en un solo equipo de producto, del discovery al lanzamiento"]],
-   ctx:"El programa dependía de la factura de la tarjeta y los puntos vencían. La empresa quería suscripción, pero no sabía qué ofrecer, a qué precio ni en qué formato.",
-   dec:"Probé formatos de plan y la experiencia de contratación con clientes antes de definir alcance, con el apoyo de un estudio de precio. Negocié con el tech lead lo innegociable del día 1 e incluí el cambio de plan en el MVP.",
-   ph:{k:"De vuelta, vía Rethink · 2024",t:"App nativa y <b>design system</b>",d:"Cuando Santander quiso reemplazar la app de Esfera por un WebView, mi equipo construyó el estudio técnico y de negocio: costo, seguridad, comportamiento del público y el valor de una experiencia personalizada en la app. Lo presenté a la CEO y al director de tecnología: la app siguió nativa y Esfera ganó su propio design system."},
-   l:"En productos financieros, simplificar para el cliente es el trabajo más difícil."},
-  {side:"Capítulo 03 · Handmade → Thoughtworks",k:["Handmade → Thoughtworks","Head de Diseño y Producto · Handmade","2022 — 2023"],t:"Dos empresas, una <b>operación</b>",
-   s:"La adquisición de Handmade, consultora brasileña de diseño, por Thoughtworks, empresa global de tecnología.",
-   p:"Una consultora de 55 personas, 42 de ellas bajo mi liderazgo, entrando en una empresa global, con un choque cultural real. El riesgo era perder justamente a quienes tenían el conocimiento y el método.",
-   o:"Organicé el conocimiento de diseño y producto y cuidé la retención de las personas clave. En Thoughtworks, mantuve el liderazgo del equipo, representé a las comunidades de diseño y producto y asumí proyectos complejos, como V3rso y Natura, para mostrar en la práctica que el camino era la integración.",
-   r:[["80%","de retención de personas clave en 2 años"],["42","personas bajo mi liderazgo en la integración"]],
-   ctx:"Thoughtworks compró Handmade para fortalecer la experiencia del cliente, el producto y el diseño en Brasil.",
-   dec:"Fui una de las responsables de la transición: organicé el conocimiento de diseño y producto, traduje nuestros métodos a la nueva estructura y cuidé la permanencia de las personas clave.",
-   a:["Ver el anuncio de la adquisición","https://www.thoughtworks.com/pt-br/about-us/news/acquisitions/handmade"],
-   l:"En una fusión, lo que se compra son las personas y su forma de trabajar. Ambas tienen que llegar enteras."},
-  {side:"Capítulo 04 · V3rso",k:["V3rso · Grupo Emiliano","Head de Producto y Diseño · Thoughtworks","2022 — 2024"],t:"Una tecnología que tiene que <b>desaparecer</b>",
-   s:"El ecosistema digital del primer tech boutique hotel de Brasil. Lideré la construcción de la plataforma, y la primera unidad abrió en 2025, en Jardins.",
-   p:"Reconocimiento facial, automatización y app en una plataforma que debía funcionar en 34 ciudades.",
-   o:"Actué como advisor del CEO: traduje su visión de hotelería en decisiones de producto e hice del negocio el criterio de las elecciones de tecnología, con CEO y equipo en la misma página. La regla: si el huésped tiene que pensar, vuelve.",
-   r:[["4,7★","en Google en la 1.ª unidad"]],
-   sc:[["R$ 11 M","de inversión en tecnología"],["34","ciudades en el plan de expansión"]],
-   ctx:"La hotelería de lujo es manual y cara de escalar. Grupo Emiliano quería un hotel donde la tecnología fuera la experiencia, y ya planeaba decenas de unidades.",
-   dec:"Respondí por el producto y el diseño, compartiendo las decisiones con los líderes de Delivery y Tecnología. Integramos servicios de terceros en una plataforma única, hicimos del perfil del huésped el dato central y tratamos la replicabilidad como requisito del MVP.",
-   ph:{k:"En la misma etapa · Thoughtworks",t:"Head de Producto y Diseño <b>LATAM</b>",d:"Lideré las áreas de diseño y producto, con hasta 120 personas en cuentas enterprise de belleza, hotelería, banca e industria. Al mismo tiempo, lideraba proyectos de alta complejidad, como V3rso y Natura, en conexión directa con Tecnología.",
-     r:[["120","personas lideradas"],["+10–20","p.p. de NPS de clientes"],["+50%","de previsibilidad"],["−35%","de retrabajo y lead time"]]},
-   q:["La combinación entre automatización e Inteligencia Artificial crea una nueva frontera para la personalización en la hotelería. En v3rso, esta tecnología deja de ser solo funcional y pasa a ser parte central de la experiencia del huésped.","Gustavo Filgueiras, CEO del Grupo Emiliano e idealizador de v3rso · traducido del portugués"],
-   a:["Ver el caso en Thoughtworks","https://www.thoughtworks.com/clients/building-a-digital-first-model-for-luxury-hospitality"],
-   l:"Pensar en la décima unidad mientras construyes la primera cambia todas las decisiones."},
-  {side:"Capítulo 05 · Rethink",k:["Rethink by Framework","CPTO","2024 — 2026"],t:"Una empresa <b>entera</b>",
-   s:"Como CPTO, respondí por siete áreas y el 83% de la empresa, reportando al CEO, y conduje la operación durante la adquisición por Framework Digital.",
-   p:"Proyectos atrasados, calidad en duda y siete áreas, con unas 140 personas, sin una estrategia que las conectara.",
-   o:"Traduje la visión del CEO en una estrategia única, estandaricé calidad y seguridad, llevé la IA a la operación con un lab que unió Diseño, Producto y Tecnología y formé los liderazgos que pasaron a sostenerla.",
-   r:[["85%","proyectos a tiempo, antes 45%"],["−70%","incidentes críticos"],["4,5","NPS de clientes, antes 3,0"],["+23%","en renovaciones"]],
-   ctx:"Producto, Diseño, Datos, Delivery, Ingeniería, Arquitectura y Calidad. Responsable de la facturación vía proyectos y de las palancas del valuation.",
-   dec:"Conecté las áreas técnicas con Producto, Diseño y Datos en una estrategia única, desarrollé liderazgos intermedios y reduje los costos operativos en un 20%.",
-   ph:{k:"En la misma fase · 2025",t:"La adquisición por <b>Framework</b>",d:"Framework Digital compró Rethink en busca de posicionamiento estratégico y presencia en São Paulo. Llevé los indicadores, ajusté las metas financieras y de eficiencia y ejecuté la integración, manteniendo a las personas clave."},
-   l:"El resultado sostenible viene de la claridad."}
- ]}
-};
-
-var CO_URL=["https://www.autoglass.com.br","https://www.esfera.com.vc","https://www.thoughtworks.com","https://v3rso.com","https://www.rethink.dev"];
-var CO={"pt": [["Conheça a Autoglass", "Grupo capixaba de soluções automotivas, com sede em Vila Velha (ES). Atua com vidros, peças e serviços para o mercado de reposição. Tem o maior estoque de vidros da América Latina, a maior variedade de peças do país e uma rede com mais de 80 lojas no Brasil, além de operação na Colômbia."], ["Conheça o Santander Esfera", "O programa de pontos e benefícios do Santander. Clientes acumulam pontos e trocam por produtos, viagens e serviços num marketplace próprio, e podem assinar o Clube Esfera para acumular mais."], ["Conheça a Thoughtworks", "Consultoria global de tecnologia, fundada em 1993 em Chicago e presente em mais de 15 países. Referência em engenharia de software e criadora do Technology Radar. Em 2022, comprou a Handmade, consultoria brasileira de design estratégico."], ["Conheça o V3rso", "Marca de hotelaria do Grupo Emiliano e primeiro tech boutique hotel do Brasil. A primeira unidade, com 39 quartos, abriu em 2025 nos Jardins, em São Paulo, sobre uma plataforma digital que usa IA para conectar cada etapa da estadia."], ["Conheça a Rethink", "Consultoria de tecnologia, design e estratégia fundada em 2017 em Belo Horizonte. Desde 2025 faz parte da Framework Digital, como Rethink by Framework, e atende empresas como Comgás, Swift e Junto Seguros."]], "en": [["About Autoglass", "An automotive solutions group based in Vila Velha, Brazil. It works with glass, parts and services for the aftermarket. It holds the largest auto glass inventory in Latin America, the widest range of parts in Brazil and a network of more than 80 stores across the country, plus operations in Colombia."], ["About Santander Esfera", "Santander's points and rewards program in Brazil. Customers earn points and redeem them for products, travel and services on its own marketplace, and can subscribe to Clube Esfera to earn more."], ["About Thoughtworks", "A global technology consultancy, founded in 1993 in Chicago and present in more than 15 countries. Known for software engineering and as the creator of the Technology Radar. In 2022 it acquired Handmade, a Brazilian strategic design consultancy."], ["About V3rso", "Grupo Emiliano's hospitality brand and Brazil's first tech boutique hotel. The first property, with 39 rooms, opened in 2025 in Jardins, São Paulo, on a digital platform that uses AI to connect every step of the stay."], ["About Rethink", "A technology, design and strategy consultancy founded in 2017 in Belo Horizonte, Brazil. Since 2025 it has been part of Framework Digital, as Rethink by Framework, serving companies such as Comgás, Swift and Junto Seguros."]], "es": [["Conoce Autoglass", "Grupo brasileño de soluciones automotrices, con sede en Vila Velha (ES). Trabaja con vidrios, piezas y servicios para el mercado de reposición. Tiene el mayor stock de vidrios de América Latina, la mayor variedad de piezas de Brasil y una red de más de 80 tiendas en el país, además de operación en Colombia."], ["Conoce Santander Esfera", "El programa de puntos y beneficios de Santander en Brasil. Los clientes acumulan puntos y los canjean por productos, viajes y servicios en un marketplace propio, y pueden suscribirse al Clube Esfera para acumular más."], ["Conoce Thoughtworks", "Consultora global de tecnología, fundada en 1993 en Chicago y presente en más de 15 países. Referente en ingeniería de software y creadora del Technology Radar. En 2022 compró Handmade, consultora brasileña de diseño estratégico."], ["Conoce V3rso", "Marca hotelera del Grupo Emiliano y primer tech boutique hotel de Brasil. La primera unidad, con 39 habitaciones, abrió en 2025 en Jardins, São Paulo, sobre una plataforma digital que usa IA para conectar cada etapa de la estadía."], ["Conoce Rethink", "Consultora de tecnología, diseño y estrategia fundada en 2017 en Belo Horizonte. Desde 2025 forma parte de Framework Digital, como Rethink by Framework, y atiende a empresas como Comgás, Swift y Junto Seguros."]]};
-var CONTRA_LI="https://www.linkedin.com/company/%E2%80%94contra/";
-var lang = "pt", variant = "b";
-function chapterHTML(d, c, i){
-  var n = "0"+(i+1);
-  var row = function(a, cls){ return '<div class="nums'+(cls?' '+cls:'')+(a.length>4?' wide':'')+'">'+a.map(function(r){return '<div><div class="v">'+r[0]+'</div><div class="l">'+r[1]+'</div></div>';}).join("")+'</div>'; };
-  var nums = c.sc ? '<h4 class="nums-h">'+d["h.res"]+'</h4>'+row(c.r)+'<h4 class="nums-h">'+d["h.scale"]+'</h4>'+row(c.sc,"scale") : row(c.r);
-  var scope = c.ph ? '<aside class="scope" aria-label="'+c.ph.k+'"><div class="sk">'+c.ph.k+'</div><h3>'+c.ph.t+'</h3><p>'+c.ph.d+'</p>'+(c.ph.r?row(c.ph.r):'')+'</aside>' : '';
-  var body;
-  if(variant === "a"){
-    body = '<p class="summary">'+c.s+'</p>'+nums+
-      '<details class="more"><summary><span class="pm" aria-hidden="true"></span>'+d.more+'</summary><div class="more-body">'+
-        '<div><h4>'+d["h.ctx"]+'</h4><p>'+c.ctx+'</p></div>'+
-        '<div><h4>'+d["h.dec"]+'</h4><p>'+c.dec+'</p></div>'+
-        (c.ph ? '<div><h4>'+d["h.phase"]+'</h4><p>'+c.ph.d+'</p></div>' : '')+
-        '<div><h4>'+d["h.lesson"]+'</h4><p class="lesson">'+c.l+'</p></div>'+
-      '</div></details>'+coHTML(i);
-  } else {
-    body = '<p class="summary">'+c.s+'</p>'+
-      '<div class="pair"><div class="circle prob"><h4>'+d["h.prob"]+'</h4><p>'+c.p+'</p></div><div class="circle sol"><h4>'+d["h.sol"]+'</h4><p>'+c.o+'</p></div></div>'+nums+
-      (c.l ? '<div class="takeaway"><h4>'+d["h.lesson"]+'</h4><p>'+c.l+'</p></div>' : '')+
-      (c.q ? '<figure class="quote"><blockquote>'+c.q[0]+'</blockquote><figcaption>'+c.q[1]+'</figcaption></figure>' : '')+
-      (c.a ? '<a class="caselink" href="'+c.a[1]+'" target="_blank" rel="noopener">'+c.a[0]+' <span aria-hidden="true">↗</span></a>' : '')+
-      coHTML(i)+scope;
-  }
-  return '<section class="chapter" id="cap-'+n+'"><div class="wrap">'+
-    '<div class="side" aria-hidden="true">'+c.side+'</div>'+
-    '<div style="min-width:0">'+
-      '<div class="counter"><b>'+n+'</b><span class="track"><i style="width:'+Math.round((i+1)/d.ch.length*100)+'%"></i></span><span>0'+d.ch.length+'</span></div>'+
-      '<div class="kicker"><b>'+c.k[0]+'</b> · '+c.k[1]+' · '+c.k[2]+'</div>'+
-      '<h2>'+c.t+'</h2>'+body+
-    '</div>'+
-  '</div></section>';
-}
-function coHTML(i){
-  var c = CO[lang] && CO[lang][i]; if(!c) return '';
-  var u = CO_URL[i], host = u.replace(/^https?:\/\/(www\.)?/,'');
-  return '<details class="co"><summary>'+c[0]+'<span class="chev" aria-hidden="true"></span></summary><div class="co-body"><p>'+c[1]+'</p><a href="'+u+'" target="_blank" rel="noopener">'+host+' ↗</a></div></details>';
-}
-function render(){
-  var d = T[lang];
-  document.documentElement.lang = lang === "pt" ? "pt-BR" : lang;
-  document.querySelectorAll("[data-i]").forEach(function(el){ var v = d[el.getAttribute("data-i")]; if(typeof v === "string") el.innerHTML = v; });
-  document.getElementById("principles").innerHTML = d.pr.map(function(x,i){ return '<li><span class="n">0'+(i+1)+'</span><div><h3>'+x[0]+'</h3><p>'+x[1]+'</p></div></li>'; }).join("");
-  document.getElementById("creds").innerHTML = d.creds.map(function(x){ return '<li><b>'+x[0]+'</b><span>'+x[1]+'</span></li>'; }).join("");
-  document.getElementById("chapters").innerHTML = d.ch.map(function(c,i){ return chapterHTML(d,c,i); }).join("");
-  var li = function(a){ return a.map(function(x){ return '<li>'+x[0]+'<span>'+x[1]+'</span></li>'; }).join(""); };
-  document.getElementById("edu").innerHTML = li(d.edu);
-  document.getElementById("clients").innerHTML = li(d.clients);
-  var cl = document.getElementById("contra-link"); if(CONTRA_LI){ cl.href = CONTRA_LI; cl.hidden = false; }
-  document.getElementById("catnums").innerHTML = d.catn.map(function(r){ return '<div><div class="v">'+r[0]+'</div><div class="l">'+r[1]+'</div></div>'; }).join("");
-  document.getElementById("roles").innerHTML = d.roles.map(function(r){ return '<span>'+r+'</span>'; }).join("");
-  document.querySelectorAll("[data-set-lang]").forEach(function(b){ b.setAttribute("aria-pressed", String(b.getAttribute("data-set-lang") === lang)); });
-  document.querySelectorAll(".ab a").forEach(function(a){ a.setAttribute("aria-current", String(a.getAttribute("data-v") === variant)); });
-}
-function readHash(){}
-document.querySelectorAll("[data-set-lang]").forEach(function(b){
-  b.addEventListener("click", function(){ lang = b.getAttribute("data-set-lang"); try{ localStorage.setItem("rl-lang", lang); }catch(e){} render(); fitLens(); });
-});
-(function(){
-  var l = null; try{ l = localStorage.getItem("rl-lang"); }catch(e){}
-  if(!l){ var n = (navigator.language||"pt").slice(0,2).toLowerCase(); l = n === "es" ? "es" : (n === "pt" ? "pt" : "en"); }
-  lang = T[l] ? l : "pt"; readHash(); render(); setTimeout(fitLens, 0);
-})();
-
-
-/* Portrait height follows the contact block: photo top meets "Contato", photo foot meets the last line */
-function fitLens(){
-  var info = document.querySelector(".contact .wrap > div:not(.side)"), photo = document.querySelector(".lens-photo");
-  if(!info || !photo) return;
-  var sharp = photo.querySelector(".lens-sharp"), frame = photo.querySelector(".lens-frame");
-  if(window.innerWidth <= 480){
-    photo.style.width = photo.style.height = photo.style.aspectRatio = "";
-    sharp.style.clipPath = ""; frame.removeAttribute("style"); return;
-  }
-  var cap = Math.round(info.parentElement.clientWidth * 0.42), W, H;
-  for(var k=0;k<3;k++){ /* text may rewrap once the photo takes room, so settle in a few passes */
-    H = info.offsetHeight;
-    W = Math.min(Math.round(H * 0.75), 360, cap);
-    H = Math.min(H, Math.round(W / 0.5));
-    photo.style.aspectRatio = "auto"; photo.style.width = W + "px"; photo.style.height = H + "px";
-  }
-  H = Math.min(info.offsetHeight, Math.round(W / 0.5)); photo.style.height = H + "px";
-  /* keep the sharp slit on the left half of the face: map it from photo pixels to the cropped box */
-  var IW = 720, IH = 960, SL = [.12,.24,.36,.66];
-  var sc = Math.max(W/IW, H/IH), dw = IW*sc, dh = IH*sc, ox = (W-dw)*.25, oy = (H-dh)*.5;
-  var l = ox+SL[0]*dw, t = oy+SL[1]*dh, r = ox+SL[2]*dw, btm = oy+SL[3]*dh;
-  sharp.style.clipPath = "inset("+t+"px "+(W-r)+"px "+(H-btm)+"px "+l+"px)";
-  frame.style.left = l+"px"; frame.style.top = t+"px"; frame.style.width = (r-l)+"px"; frame.style.height = (btm-t)+"px";
-  frame.style.right = "auto"; frame.style.bottom = "auto";
-}
-window.addEventListener("resize", fitLens);
-if(document.fonts && document.fonts.ready) document.fonts.ready.then(fitLens);
-/* Portrait: grey everywhere except red pixels around the lips */
-(function(){
-  var sharp = document.querySelector(".lens-sharp"); if(!sharp) return;
-  var src = new Image();
-  src.onload = function(){
-    try{
-      var W = src.naturalWidth, H = src.naturalHeight, c = document.createElement("canvas"); c.width = W; c.height = H;
-      var x = c.getContext("2d"); x.drawImage(src,0,0);
-      var d = x.getImageData(0,0,W,H), p = d.data;
-      var x0 = W*.26, x1 = W*.48, y0 = H*.50, y1 = H*.63;
-      for(var i=0;i<p.length;i+=4){
-        var r=p[i], g=p[i+1], b=p[i+2], px=(i/4)%W, py=Math.floor(i/4/W);
-        var lips = px>x0 && px<x1 && py>y0 && py<y1 && r>90 && r>g*1.6 && r>b*1.25;
-        if(!lips){ var y = .299*r+.587*g+.114*b; p[i]=p[i+1]=p[i+2]=y; }
-      }
-      x.putImageData(d,0,0);
-      sharp.src = c.toDataURL("image/jpeg",.9); sharp.classList.add("tinted");
-    }catch(e){}
-  };
-  src.src = "retrato.jpg";
-})();
-document.getElementById("copyMail").addEventListener("click", function(){
-  var btn = this, mail = document.getElementById("mail"), d = T[lang];
-  var reset = function(){ setTimeout(function(){ btn.textContent = d["contact.copy"]; }, 1800); };
-  var fb = function(){ var r = document.createRange(); r.selectNodeContents(mail); var s = getSelection(); s.removeAllRanges(); s.addRange(r); btn.textContent = d["contact.sel"]; reset(); };
-  try{ navigator.clipboard.writeText(mail.textContent.trim()).then(function(){ btn.textContent = d["contact.copied"]; reset(); }, fb); }catch(e){ fb(); }
-});
-</script>
+<script src="site.js" defer></script>
+</body>
+</html>
