@@ -27,7 +27,7 @@ pt:{
  "edu":[["MBA AI, Data Science &amp; Big Data","PUCRS · 2026"],["MBA Marketing Estratégico","USP · 2016"],["Comunicação Social","UFES · 2010"],["Idiomas","PT · EN · ES"]],
  "clients":[["Santander Esfera · Smiles · Gol","Loyalty e aviação"],["Google Pay · BV · Fibra · Santander","Bancos e pagamentos"],["Grupo Compass · Comgás · Compagas · Necta · Edge","Gás natural"],["Natura · Nestlé · Swift · OLX","Consumo e varejo"],["Grupo Emiliano · V3rso","Hospitalidade"],["Junto Seguros","Seguro garantia"],["Gerdau · Zenvia","Indústria e tecnologia"]],
  "contact.title":"Vamos <b>conversar</b><span class=\"period\">.</span>",
- "contact.copy":"Copiar e-mail","contact.copied":"Copiado","contact.sel":"Selecionado · ⌘C","contact.cv":"CV · em atualização",
+ "contact.send":"Enviar e-mail","contact.copy":"Copiar e-mail","contact.copied":"Copiado","contact.sel":"Selecionado · ⌘C","contact.cv":"CV · em atualização",
  "contact.langs":"Conversas em português, inglês ou espanhol.","contact.caption":"Raquel Lemos · São Paulo","footer":"São Paulo, Brasil",
  "ab.a":"Resumo","ab.b":"Lado a lado",
  "ch":[
@@ -108,7 +108,7 @@ en:{
  "edu":[["MBA AI, Data Science &amp; Big Data","PUCRS · 2026"],["MBA Strategic Marketing","USP · 2016"],["BA in Social Communication","UFES · 2010"],["Languages","PT · EN · ES"]],
  "clients":[["Santander Esfera · Smiles · Gol","Loyalty and aviation"],["Google Pay · BV · Fibra · Santander","Banking and payments"],["Grupo Compass · Comgás · Compagas · Necta · Edge","Natural gas"],["Natura · Nestlé · Swift · OLX","Consumer and retail"],["Grupo Emiliano · V3rso","Hospitality"],["Junto Seguros","Surety insurance"],["Gerdau · Zenvia","Industry and technology"]],
  "contact.title":"Let's <b>talk</b><span class=\"period\">.</span>",
- "contact.copy":"Copy email","contact.copied":"Copied","contact.sel":"Selected · ⌘C","contact.cv":"CV · being updated",
+ "contact.send":"Send email","contact.copy":"Copy email","contact.copied":"Copied","contact.sel":"Selected · ⌘C","contact.cv":"CV · being updated",
  "contact.langs":"Happy to talk in Portuguese, English or Spanish.","contact.caption":"Raquel Lemos · São Paulo","footer":"São Paulo, Brazil",
  "ab.a":"Summary","ab.b":"Side by side",
  "ch":[
@@ -189,7 +189,7 @@ es:{
  "edu":[["MBA AI, Data Science &amp; Big Data","PUCRS · 2026"],["MBA Marketing Estratégico","USP · 2016"],["Comunicación Social","UFES · 2010"],["Idiomas","PT · EN · ES"]],
  "clients":[["Santander Esfera · Smiles · Gol","Loyalty y aviación"],["Google Pay · BV · Fibra · Santander","Bancos y pagos"],["Grupo Compass · Comgás · Compagas · Necta · Edge","Gas natural"],["Natura · Nestlé · Swift · OLX","Consumo y retail"],["Grupo Emiliano · V3rso","Hotelería"],["Junto Seguros","Seguro de caución"],["Gerdau · Zenvia","Industria y tecnología"]],
  "contact.title":"<b>Hablemos</b><span class=\"period\">.</span>",
- "contact.copy":"Copiar e-mail","contact.copied":"Copiado","contact.sel":"Seleccionado · ⌘C","contact.cv":"CV · en actualización",
+ "contact.send":"Enviar correo","contact.copy":"Copiar correo","contact.copied":"Copiado","contact.sel":"Seleccionado · ⌘C","contact.cv":"CV · en actualización",
  "contact.langs":"Conversaciones en portugués, inglés o español.","contact.caption":"Raquel Lemos · São Paulo","footer":"São Paulo, Brasil",
  "ab.a":"Resumen","ab.b":"Lado a lado",
  "ch":[
@@ -373,9 +373,13 @@ if(document.fonts && document.fonts.ready) document.fonts.ready.then(fitLens);
   addEventListener("scroll", function(){ if(!tick){ tick = true; requestAnimationFrame(spy); } }, {passive:true});
   addEventListener("resize", spy); spy();
 })();
+/* E-mail is assembled only at runtime, so it never appears as text in the page source (keeps address harvesters away) */
+function mailAddr(){ return ["ofheliaraquel","gmail.com"].join("@"); }
+document.getElementById("sendMail").addEventListener("click", function(e){ e.preventDefault(); location.href = "mailto:" + mailAddr(); });
 document.getElementById("copyMail").addEventListener("click", function(){
-  var btn = this, mail = document.getElementById("mail"), d = T[lang];
+  var btn = this, mail = document.getElementById("mail"), d = T[lang], addr = mailAddr();
   var reset = function(){ setTimeout(function(){ btn.textContent = d["contact.copy"]; }, 1800); };
-  var fb = function(){ var r = document.createRange(); r.selectNodeContents(mail); var s = getSelection(); s.removeAllRanges(); s.addRange(r); btn.textContent = d["contact.sel"]; reset(); };
-  try{ navigator.clipboard.writeText(mail.textContent.trim()).then(function(){ btn.textContent = d["contact.copied"]; reset(); }, fb); }catch(e){ fb(); }
+  /* Fallback when the clipboard is unavailable: reveal the address and select it */
+  var fb = function(){ mail.textContent = addr; mail.hidden = false; var r = document.createRange(); r.selectNodeContents(mail); var s = getSelection(); s.removeAllRanges(); s.addRange(r); btn.textContent = d["contact.sel"]; reset(); fitLens(); };
+  try{ navigator.clipboard.writeText(addr).then(function(){ btn.textContent = d["contact.copied"]; reset(); }, fb); }catch(e){ fb(); }
 });

@@ -226,8 +226,8 @@ details.co .co-body a{display:inline-block;margin-top:14px;font-size:14px;letter
 .lens figcaption{margin-top:12px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
 .contact h2{margin:0;font-weight:200;font-size:clamp(44px,6.4vw,84px);line-height:1.04;letter-spacing:-.03em}
 .contact h2 b{font-weight:600;color:var(--navy)}
-.mailrow{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:40px}
-.mail{font-size:clamp(19px,2.2vw,24px);font-weight:400;user-select:all;overflow-wrap:anywhere}
+.mailrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:40px}
+.mail{margin:20px 0 0;font-size:clamp(17px,1.8vw,20px);font-weight:400;user-select:all;overflow-wrap:anywhere}
 .contact .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .contact .note{margin-top:28px;color:var(--faint);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-block:28px 96px;border-top:1px solid var(--line);font-size:13px;letter-spacing:.08em;color:var(--faint)}
@@ -394,12 +394,11 @@ footer{border-bottom:14px solid var(--navy)}
       <span class="label" data-i="nav.contact"></span>
       <h2 style="margin-top:28px" data-i="contact.title"></h2>
       <div class="mailrow">
-        <span class="mail" id="mail">ofheliaraquel@gmail.com</span>
+        <a class="btn dark" id="sendMail" href="#contato" data-i="contact.send"></a>
         <button class="btn" type="button" id="copyMail" aria-live="polite" data-i="contact.copy"></button>
+        <a class="btn" href="https://www.linkedin.com/in/ofhelia/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
       </div>
-      <div class="actions">
-        <a class="btn dark" href="https://www.linkedin.com/in/ofhelia/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
-      </div>
+      <p class="mail" id="mail" hidden></p>
     </div>
     <figure class="lens">
       <div class="lens-photo">
