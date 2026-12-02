@@ -87,8 +87,9 @@
   color-scheme:light;
 }
 *{box-sizing:border-box}
+img{max-width:100%}
 html{scroll-behavior:smooth}
-body{background:var(--white);color:var(--ink);font-family:var(--font);font-weight:400;font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--white);color:var(--ink);font-family:var(--font);font-weight:400;font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
 b,strong{font-weight:600}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:4px}
@@ -339,7 +340,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
 .label,.chapter .side,.about .side,.next .side,.counter,.nums-h,.bg h3,.lens figcaption,footer .wrap,.scope .sk,.more-body h4,.takeaway h4,.circle h4,.principles .n,.roles span{font-family:var(--mono);letter-spacing:.06em}
 .label,.nums-h,.bg h3,.lens figcaption,.scope .sk,.more-body h4,.takeaway h4,.circle h4,.chapter .side,.about .side,.next .side,.roles span{font-size:11.5px;font-weight:400}
 .hero{position:relative}
-.copan{position:absolute;right:max(0px,calc((100vw - 1160px)/2 - 40px));top:72px;width:300px;height:420px;pointer-events:none}
+.copan{position:absolute;right:0;top:72px;width:300px;height:420px;pointer-events:none}
 .copan path{fill:none;stroke:var(--ink);stroke-width:1;vector-effect:non-scaling-stroke}
 .hero .wrap > div{position:relative;z-index:1}
 footer{border-bottom:14px solid var(--navy)}
