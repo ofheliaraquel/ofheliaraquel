@@ -81,14 +81,17 @@
    Images and objects dissolve into blur at their lower edge. Single light theme by choice: white keeps text easy to read. */
 :root{
   --white:#F1ECE3; --ink:#171615; --soft:#4D4842; --faint:#6A645B; --line:#DCD4C6; --mist:#E6DFD3; --red:#C8321F; --navy:#2F4A3A;
+  /* Layout grid: one content column, one block width, one text measure, one spacing step */
+  --block-w:760px; --measure:600px; --gap-block:48px; --sect-pad:64px;
   --font:"Hanken Grotesk","Helvetica Neue",Helvetica,Arial,sans-serif;
   --serif:"Newsreader",Georgia,"Times New Roman",serif;
   --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
   color-scheme:light;
 }
 *{box-sizing:border-box}
+img{max-width:100%}
 html{scroll-behavior:smooth}
-body{background:var(--white);color:var(--ink);font-family:var(--font);font-weight:400;font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--white);color:var(--ink);font-family:var(--font);font-weight:400;font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
 b,strong{font-weight:600}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:4px}
@@ -136,7 +139,7 @@ nav a.on::after{opacity:.75;transform:none}
 .sect .wrap{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding-top:28px}
 
 /* Chapters */
-.chapter .wrap{display:grid;grid-template-columns:40px minmax(0,1fr);gap:40px 56px;padding-block:72px}
+.chapter .wrap{display:grid;grid-template-columns:40px minmax(0,1fr);gap:40px 56px;padding-block:var(--sect-pad)}
 .chapter .side{writing-mode:vertical-rl;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);white-space:nowrap}
 .counter{display:flex;align-items:center;gap:14px;font-size:13px;letter-spacing:.12em;color:var(--faint);margin-bottom:28px;font-variant-numeric:tabular-nums}
 .counter .track{position:relative;width:96px;height:1px;background:var(--line)}
@@ -144,20 +147,20 @@ nav a.on::after{opacity:.75;transform:none}
 .counter b{color:var(--ink);font-weight:500}
 .kicker{font-size:14px;line-height:1.6;letter-spacing:.04em;color:var(--soft);margin-bottom:24px}
 .kicker b{color:var(--navy)}
-.chapter h2{margin:0 0 22px;font-weight:300;font-size:clamp(32px,4.2vw,50px);line-height:1.1;letter-spacing:-.025em;text-wrap:balance;max-width:18ch}
+.chapter h2{margin:0 0 24px;font-weight:300;font-size:clamp(32px,4.2vw,50px);line-height:1.1;letter-spacing:-.025em;text-wrap:balance;max-width:18ch}
 .chapter h2 b{font-weight:600;color:var(--navy)}
 .next h2 b{font-weight:600;color:var(--navy)}
-.summary{margin:0;max-width:52ch;color:var(--soft);font-size:18px}
-.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:24px;margin-top:44px;max-width:760px}
-.nums-h{margin:44px 0 0;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
+.summary{margin:0;max-width:var(--measure);color:var(--soft);font-size:18px}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:24px;margin-top:var(--gap-block);max-width:var(--block-w)}
+.nums-h{margin:var(--gap-block) 0 0;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
 .nums-h + .nums{margin-top:16px}
 .nums.scale .v{color:var(--ink)}
 .nums.wide{grid-template-columns:repeat(3,minmax(0,1fr))}
-.creds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin:48px 0 0;padding:0;list-style:none;max-width:760px}
+.creds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin:var(--gap-block) 0 0;padding:0;list-style:none;max-width:var(--block-w)}
 .creds li{min-width:0;border-top:1px solid var(--line);padding-top:14px}
 .creds b{display:block;font-weight:500;font-size:22px;line-height:1.1;letter-spacing:-.01em;color:var(--navy)}
 .creds span{display:block;margin-top:8px;font-size:14px;line-height:1.45;color:var(--soft)}
-.scope{margin-top:48px;max-width:760px;border:1px solid var(--line);border-radius:20px;padding:32px 32px 36px}
+.scope{margin-top:var(--gap-block);max-width:var(--block-w);border:1px solid var(--line);border-radius:20px;padding:32px 32px 36px}
 .scope .sk{font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
 .scope h3{margin:12px 0 10px;font-weight:300;font-size:clamp(22px,2.4vw,28px);line-height:1.2;letter-spacing:-.015em}
 .scope h3 b{font-weight:600;color:var(--navy)}
@@ -169,7 +172,7 @@ p a{text-underline-offset:5px;text-decoration-color:var(--red)}
 .nums .v{white-space:nowrap;color:var(--navy);font-weight:300;font-size:clamp(28px,3vw,38px);line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
 .nums .l{margin-top:10px;font-size:14px;line-height:1.45;color:var(--soft)}
 
-details.more{margin-top:40px;max-width:640px}
+details.more{margin-top:var(--gap-block);max-width:var(--measure)}
 details.more summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:12px;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;padding:13px 20px;border:1px solid var(--line);border-radius:999px}
 details.more summary::-webkit-details-marker{display:none}
 details.more summary:hover{border-color:var(--ink)}
@@ -184,7 +187,7 @@ details.more[open] summary .pm::after{transform:rotate(0)}
 
 /* Problem and solution: two outlined circles that cross (fine line = problem, firm line = solution) */
 .chapter .wrap > div{container-type:inline-size}
-.pair{position:relative;display:flex;align-items:center;margin-top:44px;max-width:760px}
+.pair{position:relative;display:flex;align-items:center;margin-top:var(--gap-block);max-width:var(--block-w)}
 .pair::after{content:"";position:absolute;left:376px;top:calc(50% + 83px);width:8px;height:8px;border-radius:50%;background:var(--red)}
 .circle{flex:none;width:400px;aspect-ratio:1;border-radius:50%;padding:0 70px;display:flex;flex-direction:column;justify-content:center;gap:10px}
 .circle h4{margin:0;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
@@ -205,30 +208,30 @@ details.more[open] summary .pm::after{transform:rotate(0)}
   .sol h4::before{border:1.5px solid var(--ink)}
 }
 
-.takeaway{margin:36px 0 0;max-width:640px}
+.takeaway{margin:var(--gap-block) 0 0;max-width:var(--measure)}
 .takeaway h4{margin:0 0 8px;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
 .takeaway p{margin:0;font-size:19px;line-height:1.5;font-weight:400;color:var(--ink)}
-.quote{margin:44px 0 0;max-width:640px;border-left:1px solid var(--red);padding-left:22px}
+.quote{margin:var(--gap-block) 0 0;max-width:var(--measure);border-left:1px solid var(--red);padding-left:22px}
 .quote blockquote{margin:0;font-size:19px;line-height:1.55;font-weight:400;color:var(--ink)}
 .quote blockquote::before{content:"\201C"}.quote blockquote::after{content:"\201D"}
 .quote figcaption{margin-top:12px;font-size:13px;color:var(--soft)}
-.phase{margin:28px 0 0;max-width:640px;font-size:15px;line-height:1.6;color:var(--soft)}
+.phase{margin:28px 0 0;max-width:var(--measure);font-size:15px;line-height:1.6;color:var(--soft)}
 .caselink{display:inline-flex;align-items:center;gap:8px;margin-top:28px;font-size:14px;font-weight:500;letter-spacing:.02em;padding:12px 20px;border:1px solid var(--line);border-radius:999px;text-decoration:none}
 .caselink:hover{border-color:var(--ink)}
-details.co{margin-top:56px;max-width:760px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+details.co{margin-top:var(--gap-block);max-width:var(--block-w);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 details.co summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 0;font-size:18px;font-weight:400;letter-spacing:-.005em}
 details.co summary::-webkit-details-marker{display:none}
 details.co summary .chev{flex:none;width:9px;height:9px;margin-right:6px;border-right:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);transform:translateY(-3px) rotate(45deg);transition:transform .25s ease}
 details.co[open] summary .chev{transform:translateY(2px) rotate(225deg)}
 details.co summary:focus-visible{outline:2px solid var(--navy);outline-offset:4px}
 details.co .co-body{padding:0 0 26px}
-details.co .co-body p{margin:0;max-width:62ch;color:var(--soft);font-size:16px;line-height:1.7}
+details.co .co-body p{margin:0;max-width:var(--measure);color:var(--soft);font-size:16px;line-height:1.7}
 details.co .co-body a{display:inline-block;margin-top:14px;font-size:14px;letter-spacing:.06em;text-underline-offset:5px;text-decoration-color:var(--red)}
 /* Next chapter */
-.about .wrap{display:grid;grid-template-columns:40px minmax(0,1fr);gap:40px 56px;padding-block:56px 96px}
+.about .wrap{display:grid;grid-template-columns:40px minmax(0,1fr);gap:40px 56px;padding-block:var(--sect-pad)}
 .about .side{writing-mode:vertical-rl;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);white-space:nowrap}
-.about-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px 72px}
-.about h2{margin:0 0 28px;font-weight:300;font-size:clamp(32px,4.2vw,50px);line-height:1.1;letter-spacing:-.025em;text-wrap:balance;max-width:16ch}
+.about-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 96px}
+.about h2{margin:0 0 24px;font-weight:300;font-size:clamp(32px,4.2vw,50px);line-height:1.1;letter-spacing:-.025em;text-wrap:balance;max-width:16ch}
 .about h2 b{font-weight:600;color:var(--navy)}
 .about-text p{margin:0 0 20px;max-width:52ch;color:var(--soft);font-size:18px;line-height:1.65}
 .principles{list-style:none;margin:16px 0 0;padding:0;border-top:1px solid var(--line)}
@@ -236,30 +239,30 @@ details.co .co-body a{display:inline-block;margin-top:14px;font-size:14px;letter
 .principles .n{font-size:12px;letter-spacing:.12em;color:var(--red);font-variant-numeric:tabular-nums;padding-top:3px}
 .principles h3{margin:0 0 4px;font-size:15px;font-weight:500;letter-spacing:0;color:var(--soft)}
 .principles p{margin:0;color:var(--faint);font-size:14px;line-height:1.55}
-.next .wrap{display:grid;grid-template-columns:40px minmax(0,1fr);gap:40px 56px;padding-block:72px 96px}
-.next .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 56px;margin-top:44px;max-width:860px}
+.next .wrap{display:grid;grid-template-columns:40px minmax(0,1fr);gap:40px 56px;padding-block:var(--sect-pad)}
+.next .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 56px;margin-top:var(--gap-block);max-width:var(--block-w)}
 .next .cols h3,.proof h3{margin:0 0 8px;font-size:18px;font-weight:600;letter-spacing:-.01em}
 .next .cols p,.proof p,.proof .pd{margin:0;color:var(--soft);font-size:16px}
-.scope.feature{margin-top:56px}
+.scope.feature{margin-top:var(--gap-block)}
 .feat-link{display:inline-block;margin-top:24px;font-size:14px;letter-spacing:.06em;text-underline-offset:5px;text-decoration-color:var(--red)}
-.proof{display:grid;grid-template-columns:minmax(0,1fr);max-width:760px;gap:0;margin-top:56px;border-top:1px solid var(--line)}
+.proof{display:grid;grid-template-columns:minmax(0,1fr);max-width:var(--block-w);gap:0;margin-top:var(--gap-block);border-top:1px solid var(--line)}
 .proof > div{padding:28px 28px 0 0;min-width:0}
 .proof > div + div{padding-left:28px;border-left:1px solid var(--line)}
 .proof .label{margin-bottom:12px;display:block}
 .proof a[hidden]{display:none}
-.proof .pd{max-width:62ch}
+.proof .pd{max-width:var(--measure)}
 .proof .pd a{display:inline;margin-top:0;letter-spacing:0;font-size:inherit}
 .nw{white-space:nowrap}
-.mini{list-style:none;margin:14px 0 0;padding:0;max-width:62ch}
+.mini{list-style:none;margin:14px 0 0;padding:0;max-width:var(--measure)}
 .mini li{position:relative;padding-left:18px;color:var(--soft);font-size:16px;line-height:1.6}
 .mini li + li{margin-top:6px}
 .mini li::before{content:"";position:absolute;left:0;top:.8em;width:8px;height:1px;background:var(--red)}
 .proof a{display:inline-block;margin-top:14px;font-size:14px;letter-spacing:.06em;text-underline-offset:5px;text-decoration-color:var(--red)}
-.roles{display:flex;flex-wrap:wrap;gap:8px;margin-top:48px}
+.roles{display:flex;flex-wrap:wrap;gap:8px;margin-top:var(--gap-block)}
 .roles span{font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:10px 16px;border-radius:999px;background:var(--mist);color:var(--ink)}
 
 /* Background lists */
-.bg .wrap{display:grid;grid-template-columns:40px minmax(0,.8fr) minmax(0,1.2fr);gap:48px 112px;padding-block:72px}
+.bg .wrap{display:grid;grid-template-columns:40px minmax(0,1fr);gap:40px 56px;padding-block:var(--sect-pad)}
 .bg h3{margin:0 0 20px;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
 .bg ul{list-style:none;margin:0;padding:0}
 .bg li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
@@ -267,6 +270,8 @@ details.co .co-body a{display:inline-block;margin-top:14px;font-size:14px;letter
 
 /* Contact */
 .contact .wrap{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:40px 56px;align-items:start;padding-block:96px 72px}
+/* "Contato" label: tight line box so the top of its letters lines up with the top of the portrait */
+.contact .wrap > div > .label{display:block;line-height:1;text-box:trim-both cap alphabetic}
 /* Portrait: black and white, lightly blurred, with one sharp slit on the left half of the face; the only colour is her own red lipstick */
 .lens{margin:0}
 .lens-photo{position:relative;width:260px;max-width:100%;aspect-ratio:3/4;overflow:hidden;background:#1A1A1A}
@@ -276,6 +281,8 @@ details.co .co-body a{display:inline-block;margin-top:14px;font-size:14px;letter
 .lens-sharp.tinted{filter:none}
 .lens-frame{position:absolute;left:12%;right:64%;top:24%;bottom:34%;border:1px solid rgba(255,255,255,.85)}
 .lens figcaption{margin-top:12px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
+/* Photo and caption share the right edge (the page margin), so the caption never sticks out past the photo */
+@media (min-width:481px){.lens{display:flex;flex-direction:column;align-items:flex-end}.lens figcaption{text-align:right}}
 .contact h2{margin:0;font-weight:200;font-size:clamp(44px,6.4vw,84px);line-height:1.04;letter-spacing:-.03em}
 .contact h2 b{font-weight:600;color:var(--navy)}
 .mailrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:40px}
@@ -291,9 +298,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
   nav a{padding-block:10px}
   nav a::after{bottom:4px}
   .hero .wrap{padding-block:56px 80px}
-  .chapter .wrap{grid-template-columns:1fr;gap:28px;padding-block:56px}
+  :root{--sect-pad:48px;--gap-block:40px}
+  .chapter .wrap{grid-template-columns:1fr;gap:28px}
   .chapter .side,.next .side,.bg .side,.contact .side,.about .side{display:none}
-  .about .wrap{grid-template-columns:1fr;padding-top:24px}
+  .about .wrap{grid-template-columns:1fr}
   .about-grid{grid-template-columns:1fr}
   .next .wrap{grid-template-columns:1fr}
   .contact .wrap{grid-template-columns:minmax(0,1fr) auto;gap:32px}
@@ -339,7 +347,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
 .label,.chapter .side,.about .side,.next .side,.counter,.nums-h,.bg h3,.lens figcaption,footer .wrap,.scope .sk,.more-body h4,.takeaway h4,.circle h4,.principles .n,.roles span{font-family:var(--mono);letter-spacing:.06em}
 .label,.nums-h,.bg h3,.lens figcaption,.scope .sk,.more-body h4,.takeaway h4,.circle h4,.chapter .side,.about .side,.next .side,.roles span{font-size:11.5px;font-weight:400}
 .hero{position:relative}
-.copan{position:absolute;right:max(0px,calc((100vw - 1160px)/2 - 40px));top:72px;width:300px;height:420px;pointer-events:none}
+.copan{position:absolute;right:0;top:72px;width:300px;height:420px;pointer-events:none}
 .copan path{fill:none;stroke:var(--ink);stroke-width:1;vector-effect:non-scaling-stroke}
 .hero .wrap > div{position:relative;z-index:1}
 footer{border-bottom:14px solid var(--navy)}
@@ -414,7 +422,7 @@ footer{border-bottom:14px solid var(--navy)}
     <div class="side chapter-side" aria-hidden="true" style="writing-mode:vertical-rl;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint)" data-i="next.side">Chapter 06 · Next</div>
     <div style="min-width:0">
       <div class="counter"><b>06</b><span class="track"><i style="width:100%"></i></span><span data-i="next.when">2027 →</span></div>
-      <h2 style="margin:0 0 22px;font-weight:300;font-size:clamp(32px,4.2vw,50px);line-height:1.1;letter-spacing:-.025em;max-width:20ch" data-i="next.title">Product and Technology, with <b>AI inside</b></h2>
+      <h2 style="margin:0 0 24px;font-weight:300;font-size:clamp(32px,4.2vw,50px);line-height:1.1;letter-spacing:-.025em;max-width:20ch" data-i="next.title">Product and Technology, with <b>AI inside</b></h2>
       <p class="summary" data-i="next.summary">Next step: leading Product and Technology together, as CPO or CPTO. AI is not a separate department: it has already changed how teams work and is already the core of the products that matter.</p>
       <div class="cols">
         <div><h3 data-i="next.opsH">AI in operations</h3><p data-i="next.ops">Automation and agents inside how teams discover, decide and deliver. With clear governance and metrics.</p></div>
@@ -439,8 +447,10 @@ footer{border-bottom:14px solid var(--navy)}
 <section class="bg">
   <div class="wrap">
     <div class="side" aria-hidden="true"></div>
-    <div><h3 data-i="bg.edu">Education</h3><ul id="edu"><li>MBA AI, Data Science &amp; Big Data<span>PUCRS · 2026</span></li><li>MBA Strategic Marketing<span>USP · 2016</span></li><li>BA in Social Communication<span>UFES · 2010</span></li><li>Languages<span>PT · EN · ES</span></li></ul></div>
-    <div><h3 data-i="bg.clients">Clients · via Handmade, Thoughtworks and Rethink</h3><ul id="clients"><li>Santander Esfera · Smiles · Gol<span>Loyalty and aviation</span></li><li>Google Pay · BV · Fibra · Santander<span>Banking and payments</span></li><li>Grupo Compass · Comgás · Compagas · Necta · Edge<span>Natural gas</span></li><li>Natura · Nestlé · Swift · OLX<span>Consumer and retail</span></li><li>Grupo Emiliano · V3rso<span>Hospitality</span></li><li>Junto Seguros<span>Surety insurance</span></li><li>Gerdau · Zenvia<span>Industry and technology</span></li></ul></div>
+    <div class="about-grid">
+      <div><h3 data-i="bg.edu">Education</h3><ul id="edu"><li>MBA AI, Data Science &amp; Big Data<span>PUCRS · 2026</span></li><li>MBA Strategic Marketing<span>USP · 2016</span></li><li>BA in Social Communication<span>UFES · 2010</span></li><li>Languages<span>PT · EN · ES</span></li></ul></div>
+      <div><h3 data-i="bg.clients">Clients · via Handmade, Thoughtworks and Rethink</h3><ul id="clients"><li>Santander Esfera · Smiles · Gol<span>Loyalty and aviation</span></li><li>Google Pay · BV · Fibra · Santander<span>Banking and payments</span></li><li>Grupo Compass · Comgás · Compagas · Necta · Edge<span>Natural gas</span></li><li>Natura · Nestlé · Swift · OLX<span>Consumer and retail</span></li><li>Grupo Emiliano · V3rso<span>Hospitality</span></li><li>Junto Seguros<span>Surety insurance</span></li><li>Gerdau · Zenvia<span>Industry and technology</span></li></ul></div>
+    </div>
   </div>
 </section>
 
