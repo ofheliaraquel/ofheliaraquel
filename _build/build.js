@@ -83,7 +83,7 @@ function head(code) {
       "@type": "Person",
       name: "Raquel Lemos",
       url: SITE,
-      image: SITE + "retrato.jpg",
+      image: SITE + "og-retrato.jpg",
       jobTitle: L.jobTitle,
       description: L.ogDescription,
       address: { "@type": "PostalAddress", addressLocality: "São Paulo", addressCountry: "BR" },
@@ -113,7 +113,7 @@ ${alternates}
 <meta property="og:description" content="${esc(L.ogDescription)}">
 <meta property="og:locale" content="${L.ogLocale}">
 ${ogAlt}
-<meta property="og:image" content="${SITE}retrato.jpg">
+<meta property="og:image" content="${SITE}og-retrato.jpg">
 <meta property="og:image:width" content="720">
 <meta property="og:image:height" content="960">
 <meta property="og:image:alt" content="${esc(L.ogAlt)}">
