@@ -1,0 +1,4 @@
+# GitHub Pages (Jekyll): do not publish the docs or the build sources
+exclude:
+  - README.md
+  - _build
