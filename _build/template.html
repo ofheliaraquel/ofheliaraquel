@@ -194,6 +194,8 @@ details.co .co-body a{display:inline-block;margin-top:14px;font-size:14px;letter
 
 /* Contact */
 .contact .wrap{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:40px 56px;align-items:start;padding-block:96px 72px}
+/* "Contato" label: tight line box so the top of its letters lines up with the top of the portrait */
+.contact .wrap > div > .label{display:block;line-height:1;text-box:trim-both cap alphabetic}
 /* Portrait: black and white, lightly blurred, with one sharp slit on the left half of the face; the only colour is her own red lipstick */
 .lens{margin:0}
 .lens-photo{position:relative;width:260px;max-width:100%;aspect-ratio:3/4;overflow:hidden;background:#1A1A1A}
@@ -203,6 +205,8 @@ details.co .co-body a{display:inline-block;margin-top:14px;font-size:14px;letter
 .lens-sharp.tinted{filter:none}
 .lens-frame{position:absolute;left:12%;right:64%;top:24%;bottom:34%;border:1px solid rgba(255,255,255,.85)}
 .lens figcaption{margin-top:12px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
+/* Photo and caption share the right edge (the page margin), so the caption never sticks out past the photo */
+@media (min-width:481px){.lens{display:flex;flex-direction:column;align-items:flex-end}.lens figcaption{text-align:right}}
 .contact h2{margin:0;font-weight:200;font-size:clamp(44px,6.4vw,84px);line-height:1.04;letter-spacing:-.03em}
 .contact h2 b{font-weight:600;color:var(--navy)}
 .mailrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:40px}
