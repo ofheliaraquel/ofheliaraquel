@@ -68,7 +68,7 @@ nav a.on::after{opacity:.75;transform:none}
 .counter .track{position:relative;width:96px;height:1px;background:var(--line)}
 .counter .track i{position:absolute;left:0;top:0;height:1px;background:var(--red)}
 .counter b{color:var(--ink);font-weight:500}
-.kicker{font-size:14px;letter-spacing:.04em;color:var(--soft);margin-bottom:14px}
+.kicker{font-size:14px;line-height:1.6;letter-spacing:.04em;color:var(--soft);margin-bottom:24px}
 .kicker b{color:var(--navy)}
 .chapter h2{margin:0 0 22px;font-weight:300;font-size:clamp(32px,4.2vw,50px);line-height:1.1;letter-spacing:-.025em;text-wrap:balance;max-width:18ch}
 .chapter h2 b{font-weight:600;color:var(--navy)}
@@ -88,6 +88,8 @@ nav a.on::after{opacity:.75;transform:none}
 .scope h3{margin:12px 0 10px;font-weight:300;font-size:clamp(22px,2.4vw,28px);line-height:1.2;letter-spacing:-.015em}
 .scope h3 b{font-weight:600;color:var(--navy)}
 .scope p{margin:0;max-width:56ch;color:var(--soft);font-size:16px}
+/* Links inside running text: always the red underline */
+p a{text-underline-offset:5px;text-decoration-color:var(--red)}
 .scope .nums{margin-top:28px}
 .nums > div{min-width:0;border-top:1px solid var(--line);padding-top:16px}
 .nums .v{white-space:nowrap;color:var(--navy);font-weight:300;font-size:clamp(28px,3vw,38px);line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
@@ -227,6 +229,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
   .proof > div{padding:24px 0}
 }
 @media (max-width:640px){
+  .kicker{margin-bottom:28px}
+  /* Contact: send e-mail on its own row, copy and LinkedIn side by side below */
+  .mailrow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mailrow #sendMail{grid-column:1/-1}
+  .mailrow .btn{justify-content:center;padding-inline:12px}
   .contact .wrap{gap:24px}
   .nums{grid-template-columns:1fr;gap:0}
   .nums > div{display:grid;grid-template-columns:120px minmax(0,1fr);align-items:baseline;gap:16px;padding:16px 0}
