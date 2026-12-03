@@ -11,6 +11,7 @@ Site pessoal de Raquel Lemos, publicado pelo GitHub Pages no domínio `ofhs.com.
 | `_build/build.js` | Gera as páginas finais a partir dos dois arquivos acima | Raramente |
 | `index.html`, `en/index.html`, `es/index.html`, `sitemap.xml`, `llms.txt` | Páginas geradas, com o texto já dentro do HTML | **Não**: são sobrescritas |
 | `retrato.jpg` | Retrato, já sem metadados (EXIF) | Só para trocar a foto |
+| `og-pt.jpg`, `og-en.jpg`, `og-es.jpg` | Imagens de prévia dos links (1200x627), geradas por `node _build/og.js` (precisa do Playwright) | Não: gere de novo se mudar o título ou a foto |
 
 As páginas saem prontas, com todo o texto no HTML, para que qualquer buscador (Google, Bing, DuckDuckGo, buscadores com IA) e as prévias do LinkedIn e do WhatsApp leiam o conteúdo sem precisar rodar JavaScript.
 
