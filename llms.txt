@@ -123,7 +123,7 @@ https://the-cat.co
 ### Contra · Co-founder · 2025
 
 An itinerant traction studio I founded in 2025 with Diego Aranha and Marcos Vianna to sharpen the innovation decisions of founders and CEOs. With no fixed base and only a few, very specific projects a year, Contra was created to put into practice what we believe in: strategy and business-idea validation with AI as the means, reaching results with more focus and efficiency. It is also my lab for testing what I know in practice, in a seasonal format that fits alongside a full-time executive role. While at Rethink, I acted as an advisor. Afterwards, I worked hands-on across three fronts:
-- AI-native products: strategy, architecture and the choice of models and tools.
+- AI-native products: product strategy and technology decisions, such as models and tools, driven by the business.
 - A critical read of where AI truly adds value, in solutions and in processes.
 - Advice to founders: value proposition, idea validation, traction, teams and scale.
 
@@ -276,7 +276,7 @@ https://the-cat.co
 ### Contra · Cofundadora · 2025
 
 Estúdio de tração itinerante que fundei em 2025 com Diego Aranha e Marcos Vianna para qualificar as decisões de inovação de fundadores e CEOs. Sem sede fixa e com poucos projetos por ano, todos muito específicos, a Contra nasceu para pôr em prática o que acreditamos: estratégia e validação de ideias de negócio com a IA como meio, para chegar ao resultado com mais foco e eficiência. É também meu laboratório para testar na prática o que sei, num formato sazonal que convive com uma posição executiva em tempo integral. Enquanto estive na Rethink, atuei como advisor. Depois, apoiei diretamente em três frentes:
-- Produtos com IA no núcleo: estratégia, arquitetura e escolha de modelos e ferramentas.
+- Produtos com IA no núcleo: estratégia de produto e decisões de tecnologia, como modelos e ferramentas, a partir do negócio.
 - Leitura crítica de onde a IA de fato agrega, nas soluções e nos processos.
 - Aconselhamento a fundadores: proposta de valor, validação de ideias, tração, times e escala.
 

@@ -35,7 +35,7 @@ const LANGS = {
     mba: "MBA em AI, Data Science & Big Data",
     jobTitle: "Executiva de Produto e Tecnologia (CPTO)",
     alt: "Retrato de Raquel Lemos em preto e branco, com o batom vermelho em cor",
-    ogAlt: "Retrato de Raquel Lemos",
+    ogAlt: "Raquel Lemos: Complexidade vira clareza. Com retrato em preto e branco.",
     aNav: "Seções", aLang: "Idioma",
   },
   en: {
@@ -47,7 +47,7 @@ const LANGS = {
     mba: "MBA in AI, Data Science & Big Data",
     jobTitle: "Product and Technology Executive (CPTO)",
     alt: "Black and white portrait of Raquel Lemos, with her red lipstick in colour",
-    ogAlt: "Portrait of Raquel Lemos",
+    ogAlt: "Raquel Lemos: Complexity into clarity. With a black-and-white portrait.",
     aNav: "Sections", aLang: "Language",
   },
   es: {
@@ -59,7 +59,7 @@ const LANGS = {
     mba: "MBA en AI, Data Science & Big Data",
     jobTitle: "Ejecutiva de Producto y Tecnología (CPTO)",
     alt: "Retrato de Raquel Lemos en blanco y negro, con el labial rojo en color",
-    ogAlt: "Retrato de Raquel Lemos",
+    ogAlt: "Raquel Lemos: Complejidad en claridad. Con retrato en blanco y negro.",
     aNav: "Secciones", aLang: "Idioma",
   },
 };
@@ -133,13 +133,14 @@ ${alternates}
 <meta property="og:description" content="${esc(L.ogDescription)}">
 <meta property="og:locale" content="${L.ogLocale}">
 ${ogAlt}
-<meta property="og:image" content="${SITE}og-retrato.jpg">
-<meta property="og:image:width" content="720">
-<meta property="og:image:height" content="960">
+<meta property="og:image" content="${SITE}og-${code}.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
 <meta property="og:image:alt" content="${esc(L.ogAlt)}">
 <meta property="profile:first_name" content="Raquel">
 <meta property="profile:last_name" content="Lemos">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${FAVICON}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
