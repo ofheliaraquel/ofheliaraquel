@@ -50,7 +50,7 @@ nav a.on::after{opacity:.75;transform:none}
 .hero .label{display:flex;align-items:center;gap:12px;margin-bottom:40px}
 .hero h1{margin:0;font-weight:200;font-size:clamp(44px,6.4vw,84px);line-height:1.04;letter-spacing:-.03em;text-wrap:balance}
 .hero h1 b{font-weight:600;color:var(--navy)}
-.hero .lede{margin:36px 0 0;max-width:40ch;color:var(--soft);font-size:18px}
+.hero .lede{margin:36px 0 0;max-width:46ch;color:var(--soft);font-size:18px}
 .hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:44px}
 .btn{display:inline-flex;align-items:center;gap:10px;font:500 12px/1 var(--font);letter-spacing:.14em;text-transform:uppercase;padding:16px 24px;border-radius:999px;text-decoration:none;border:1px solid var(--line);background:var(--white);color:var(--ink);cursor:pointer;transition:background .2s,border-color .2s}
 .btn:hover{border-color:var(--ink)}
@@ -214,7 +214,8 @@ details.co .co-body a{display:inline-block;margin-top:14px;font-size:14px;letter
 .mailrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:40px}
 .mail{margin:20px 0 0;font-size:clamp(17px,1.8vw,20px);font-weight:400;user-select:all;overflow-wrap:anywhere}
 .contact .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.contact .note{margin-top:28px;color:var(--faint);font-size:14px}
+.contact .note{margin:28px 0 0;max-width:var(--measure);color:var(--faint);font-size:14px;line-height:1.6}
+.contact-lede{margin:24px 0 0;max-width:var(--measure);color:var(--soft);font-size:18px;line-height:1.6}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-block:28px 96px;border-top:1px solid var(--line);font-size:13px;letter-spacing:.08em;color:var(--faint)}
 
 /* Responsive */
@@ -386,12 +387,14 @@ footer{border-bottom:14px solid var(--navy)}
     <div>
       <span class="label" data-i="nav.contact"></span>
       <h2 style="margin-top:28px" data-i="contact.title"></h2>
+      <p class="contact-lede" data-i="contact.lede"></p>
       <div class="mailrow">
         <a class="btn dark" id="sendMail" href="#contato" data-i="contact.send"></a>
         <button class="btn" type="button" id="copyMail" aria-live="polite" data-i="contact.copy"></button>
         <a class="btn" href="https://www.linkedin.com/in/ofhelia/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
       </div>
       <p class="mail" id="mail" hidden></p>
+      <p class="note" data-i="contact.note"></p>
     </div>
     <figure class="lens">
       <div class="lens-photo">

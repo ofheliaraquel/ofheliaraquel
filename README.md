@@ -9,7 +9,7 @@ Site pessoal de Raquel Lemos, publicado pelo GitHub Pages no domínio `ofhs.com.
 | `site.js` | Todos os textos (PT, EN, ES, no objeto `T`) e o comportamento da página | Sim |
 | `_build/template.html` | Layout e estilos da página | Sim |
 | `_build/build.js` | Gera as páginas finais a partir dos dois arquivos acima | Raramente |
-| `index.html`, `en/index.html`, `es/index.html`, `sitemap.xml` | Páginas geradas, com o texto já dentro do HTML | **Não**: são sobrescritas |
+| `index.html`, `en/index.html`, `es/index.html`, `sitemap.xml`, `llms.txt` | Páginas geradas, com o texto já dentro do HTML | **Não**: são sobrescritas |
 | `retrato.jpg` | Retrato, já sem metadados (EXIF) | Só para trocar a foto |
 
 As páginas saem prontas, com todo o texto no HTML, para que qualquer buscador (Google, Bing, DuckDuckGo, buscadores com IA) e as prévias do LinkedIn e do WhatsApp leiam o conteúdo sem precisar rodar JavaScript.
