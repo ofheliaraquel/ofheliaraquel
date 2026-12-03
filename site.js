@@ -360,7 +360,7 @@ function fitLens(){
 }
 window.addEventListener("resize", fitLens);
 if(document.fonts && document.fonts.ready) document.fonts.ready.then(fitLens);
-/* Portrait: grey everywhere except red pixels around the lips */
+/* Portrait: warm grey (CSS sepia(.25) on greyscale) everywhere except red pixels around the lips */
 (function(){
   var sharp = document.querySelector(".lens-sharp"); if(!sharp) return;
   var src = new Image();
@@ -373,7 +373,7 @@ if(document.fonts && document.fonts.ready) document.fonts.ready.then(fitLens);
       for(var i=0;i<p.length;i+=4){
         var r=p[i], g=p[i+1], b=p[i+2], px=(i/4)%W, py=Math.floor(i/4/W);
         var lips = px>x0 && px<x1 && py>y0 && py<y1 && r>90 && r>g*1.6 && r>b*1.25;
-        if(!lips){ var y = .299*r+.587*g+.114*b; p[i]=p[i+1]=p[i+2]=y; }
+        if(!lips){ var y = .299*r+.587*g+.114*b; p[i]=Math.min(255,y*1.088); p[i+1]=Math.min(255,y*1.051); p[i+2]=y*.984; }
       }
       x.putImageData(d,0,0);
       sharp.src = c.toDataURL("image/jpeg",.9); sharp.classList.add("tinted");
