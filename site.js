@@ -5,6 +5,7 @@ pt:{
  "hero.title":"Complexidade vira <b>clareza</b><span class=\"period\">.</span>",
  "hero.lede":"Transformo a estratégia da empresa em operação que entrega. Faço negócio e tecnologia falarem a mesma língua: levo a estratégia para Produto, Design, Engenharia e Dados e trago a tecnologia de volta como resultado que o negócio sente.",
  "creds":[["CPTO","reportando ao CEO"],["140 pessoas","sob minha liderança"],["7 áreas","de Produto a Engenharia, Dados e Delivery"],["2 aquisições","Handmade pela Thoughtworks e Rethink pela Framework"]],
+ "hero.now":"Hoje, em paralelo: cofundadora do <a href=\"#proximo\">Contra</a>, estúdio de tração, e construindo o <a href=\"#proximo\">the cat &amp; co.</a>, um produto de IA.",
  "hero.cta":"Ver capítulos",
  "sect.about":"Quem sou",
  "about.title":"Liderança que <b>constrói junto</b>",
@@ -12,7 +13,7 @@ pt:{
  "about.self":"Sou minimalista, na vida e no trabalho: gosto do que é claro, organizado e objetivo. Leio, caminho, e a música é uma constante. Gosto de experimentar e de aprender construindo com as próprias mãos, o mesmo impulso que me leva a estudar tecnologia a fundo: entender como se faz para decidir sabendo o que custa.",
  "about.leadH":"Como lidero",
  "pr":[["Confiança de mão dupla","Combino franqueza com cada líder desde o início e peço feedback com a mesma clareza com que dou."],["Líderes como hubs","Conheço a fundo quem responde a mim, e cada líder conhece o próprio time: é assim que acompanho mais de cem pessoas."],["Decisão difícil faz parte do trabalho","Trocas de liderança e reestruturações fazem parte do cargo: decido com contexto, sem adiar, e explico o porquê."]],
- "sect.ch":"Capítulos · a complexidade cresce","sect.next":"Próximo capítulo","sect.bg":"Formação e clientes",
+ "sect.ch":"Capítulos · o mais recente primeiro","sect.path":"Como cheguei aqui · a complexidade cresce","sect.next":"Próximo capítulo","sect.bg":"Formação e clientes",
  "more":"Ler o case","h.ctx":"Contexto","h.dec":"A decisão","h.phase":"Na mesma fase","h.lesson":"O que ficou","h.prob":"Problema","h.sol":"Solução","h.res":"Resultado","h.scale":"Escala","h.biz":"Negócio e pessoas",
  "next.side":"Capítulo 06 · Próximo","next.when":"Aberta a conversas",
  "next.title":"Produto e Tecnologia, com <b>IA dentro</b>",
@@ -71,7 +72,7 @@ pt:{
    q:["A combinação entre automação e Inteligência Artificial cria uma nova fronteira para a personalização na hotelaria. No v3rso, essa tecnologia deixa de ser apenas funcional e passa a ser parte central da experiência do hóspede.","Gustavo Filgueiras, CEO do Grupo Emiliano e idealizador do v3rso"],
    a:["Ver o case na Thoughtworks","https://www.thoughtworks.com/pt-br/clients/building-a-digital-first-model-for-luxury-hospitality"],
    l:"Pensar na décima unidade enquanto se constrói a primeira muda todas as decisões."},
-  {side:"Capítulo 05 · Rethink",k:["Rethink by Framework","CPTO","2024 — 2026"],t:"Sete áreas, <b>uma estratégia</b>",
+  {side:"Capítulo 05 · Rethink",k:["Rethink by Framework","CPTO","2024 — abr. 2026"],t:"Sete áreas, <b>uma estratégia</b>",
    s:"Como CPTO, respondi por sete áreas e 83% da empresa, reportando ao CEO, e conduzi a operação durante a aquisição pela Framework Digital.",
    p:"Projetos atrasados, qualidade em xeque e sete áreas, com cerca de 140 pessoas, sem uma estratégia que as conectasse.",
    o:"Traduzi a visão do CEO numa estratégia única, padronizei qualidade e segurança, levei IA para a operação com um lab que uniu Design, Produto e Tecnologia e formei as lideranças que passaram a sustentá-la. Na frente comercial, captei Swift (JBS) e Junto Seguros.",
@@ -88,6 +89,7 @@ en:{
  "hero.title":"Complexity into <b>clarity</b><span class=\"period\">.</span>",
  "hero.lede":"I turn company strategy into an operation that delivers. I get business and technology speaking the same language: I take strategy to Product, Design, Engineering and Data, and bring technology back as results the business can feel.",
  "creds":[["CPTO","reporting to the CEO"],["140 people","under my leadership"],["7 areas","from Product to Engineering, Data and Delivery"],["2 acquisitions","Handmade by Thoughtworks and Rethink by Framework"]],
+ "hero.now":"Today, alongside: co-founder of <a href=\"#proximo\">Contra</a>, a traction studio, and building <a href=\"#proximo\">the cat &amp; co.</a>, an AI product.",
  "hero.cta":"See chapters",
  "sect.about":"About",
  "about.title":"Leadership that <b>builds alongside</b>",
@@ -95,7 +97,7 @@ en:{
  "about.self":"I'm a minimalist, in life and at work: I like what is clear, organized and objective. I read, I walk, and music is a constant. I like to experiment and to learn by building things with my own hands, the same drive that leads me to study technology in depth: understanding how it's made, so I can decide knowing what it costs.",
  "about.leadH":"How I lead",
  "pr":[["Two-way trust","I agree on candor with each leader from the start and ask for feedback as clearly as I give it."],["Leaders as hubs","I know the people who report to me in depth, and each leader knows their own team: that's how I follow more than a hundred people."],["Hard decisions come with the job","Leadership changes and restructurings are part of the role: I decide with context, without delay, and explain why."]],
- "sect.ch":"Chapters · complexity grows","sect.next":"Next chapter","sect.bg":"Education and clients",
+ "sect.ch":"Chapters · most recent first","sect.path":"How I got here · complexity grows","sect.next":"Next chapter","sect.bg":"Education and clients",
  "more":"Read the case","h.ctx":"Context","h.dec":"The decision","h.phase":"Same period","h.lesson":"What stayed","h.prob":"Problem","h.sol":"Solution","h.res":"Result","h.scale":"Scale","h.biz":"Business and people",
  "next.side":"Chapter 06 · Next","next.when":"Open to conversations",
  "next.title":"Product and Technology, with <b>AI inside</b>",
@@ -154,7 +156,7 @@ en:{
    q:["The combination of automation and Artificial Intelligence creates a new frontier for personalization in hospitality. At v3rso, this technology stops being merely functional and becomes a central part of the guest experience.","Gustavo Filgueiras, CEO of Grupo Emiliano and creator of v3rso · translated from Portuguese"],
    a:["See the case on Thoughtworks","https://www.thoughtworks.com/clients/building-a-digital-first-model-for-luxury-hospitality"],
    l:"Thinking about the tenth property while building the first changes every decision."},
-  {side:"Chapter 05 · Rethink",k:["Rethink by Framework","CPTO","2024 — 2026"],t:"Seven areas, <b>one strategy</b>",
+  {side:"Chapter 05 · Rethink",k:["Rethink by Framework","CPTO","2024 — Apr 2026"],t:"Seven areas, <b>one strategy</b>",
    s:"As CPTO, I was accountable for seven areas and 83% of the company, reporting to the CEO, and led the operation through the acquisition by Framework Digital.",
    p:"Late projects, quality in question and seven areas, with about 140 people, without a strategy connecting them.",
    o:"I translated the CEO's vision into one strategy, standardized quality and security, brought AI into the operation through a lab that joined Design, Product and Technology, and developed the leaders who came to sustain it. On the commercial front, I brought in Swift (JBS) and Junto Seguros.",
@@ -171,6 +173,7 @@ es:{
  "hero.title":"Complejidad en <b>claridad</b><span class=\"period\">.</span>",
  "hero.lede":"Transformo la estrategia de la empresa en una operación que entrega. Hago que negocio y tecnología hablen el mismo idioma: llevo la estrategia a Producto, Diseño, Ingeniería y Datos y traigo la tecnología de vuelta como resultados que el negocio siente.",
  "creds":[["CPTO","reportando al CEO"],["140 personas","bajo mi liderazgo"],["7 áreas","de Producto a Ingeniería, Datos y Delivery"],["2 adquisiciones","Handmade por Thoughtworks y Rethink por Framework"]],
+ "hero.now":"Hoy, en paralelo: cofundadora de <a href=\"#proximo\">Contra</a>, estudio de tracción, y construyendo <a href=\"#proximo\">the cat &amp; co.</a>, un producto de IA.",
  "hero.cta":"Ver capítulos",
  "sect.about":"Quién soy",
  "about.title":"Liderazgo que <b>construye junto</b>",
@@ -178,7 +181,7 @@ es:{
  "about.self":"Soy minimalista, en la vida y en el trabajo: me gusta lo claro, ordenado y objetivo. Leo, camino, y la música es una constante. Me gusta experimentar y aprender construyendo con mis propias manos, el mismo impulso que me lleva a estudiar tecnología a fondo: entender cómo se hace para decidir sabiendo lo que cuesta.",
  "about.leadH":"Cómo lidero",
  "pr":[["Confianza de doble vía","Acuerdo franqueza con cada líder desde el inicio y pido feedback con la misma claridad con la que lo doy."],["Líderes como hubs","Conozco a fondo a quienes me reportan, y cada líder conoce a su equipo: así acompaño a más de cien personas."],["La decisión difícil es parte del trabajo","Los cambios de liderazgo y las reestructuraciones son parte del cargo: decido con contexto, sin postergar, y explico el porqué."]],
- "sect.ch":"Capítulos · la complejidad crece","sect.next":"Próximo capítulo","sect.bg":"Formación y clientes",
+ "sect.ch":"Capítulos · el más reciente primero","sect.path":"Cómo llegué aquí · la complejidad crece","sect.next":"Próximo capítulo","sect.bg":"Formación y clientes",
  "more":"Leer el caso","h.ctx":"Contexto","h.dec":"La decisión","h.phase":"En la misma etapa","h.lesson":"Lo que quedó","h.prob":"Problema","h.sol":"Solución","h.res":"Resultado","h.scale":"Escala","h.biz":"Negocio y personas",
  "next.side":"Capítulo 06 · Próximo","next.when":"Abierta a conversar",
  "next.title":"Producto y Tecnología, con <b>IA adentro</b>",
@@ -237,7 +240,7 @@ es:{
    q:["La combinación entre automatización e Inteligencia Artificial crea una nueva frontera para la personalización en la hotelería. En v3rso, esta tecnología deja de ser solo funcional y pasa a ser parte central de la experiencia del huésped.","Gustavo Filgueiras, CEO del Grupo Emiliano e idealizador de v3rso · traducido del portugués"],
    a:["Ver el caso en Thoughtworks","https://www.thoughtworks.com/clients/building-a-digital-first-model-for-luxury-hospitality"],
    l:"Pensar en la décima unidad mientras construyes la primera cambia todas las decisiones."},
-  {side:"Capítulo 05 · Rethink",k:["Rethink by Framework","CPTO","2024 — 2026"],t:"Siete áreas, <b>una estrategia</b>",
+  {side:"Capítulo 05 · Rethink",k:["Rethink by Framework","CPTO","2024 — abr. 2026"],t:"Siete áreas, <b>una estrategia</b>",
    s:"Como CPTO, respondí por siete áreas y el 83% de la empresa, reportando al CEO, y conduje la operación durante la adquisición por Framework Digital.",
    p:"Proyectos atrasados, calidad en duda y siete áreas, con unas 140 personas, sin una estrategia que las conectara.",
    o:"Traduje la visión del CEO en una estrategia única, estandaricé calidad y seguridad, llevé la IA a la operación con un lab que unió Diseño, Producto y Tecnología y formé los liderazgos que pasaron a sostenerla. En el frente comercial, capté Swift (JBS) y Junto Seguros.",
@@ -290,13 +293,20 @@ function coHTML(i){
   var u = CO_URL[i], host = u.replace(/^https?:\/\/(www\.)?/,'');
   return '<details class="co"><summary>'+c[0]+'<span class="chev" aria-hidden="true"></span></summary><div class="co-body"><p>'+c[1]+'</p><a href="'+u+'" target="_blank" rel="noopener">'+host+' ↗</a></div></details>';
 }
+// Most recent chapter first (the anchor recruiters look for), then the path in chronological order
+function chaptersHTML(d){
+  var last = d.ch.length - 1, html = chapterHTML(d, d.ch[last], last);
+  html += '<div class="sect sect-path" id="trajetoria"><div class="wrap"><span class="label">'+d["sect.path"]+'</span><span class="label">01 — 0'+last+'</span></div></div>';
+  for(var i = 0; i < last; i++) html += chapterHTML(d, d.ch[i], i);
+  return html;
+}
 function render(){
   var d = T[lang];
   document.documentElement.lang = lang === "pt" ? "pt-BR" : lang;
   document.querySelectorAll("[data-i]").forEach(function(el){ var v = d[el.getAttribute("data-i")]; if(typeof v === "string") el.innerHTML = v; });
   document.getElementById("principles").innerHTML = d.pr.map(function(x,i){ return '<li><span class="n">0'+(i+1)+'</span><div><h3>'+x[0]+'</h3><p>'+x[1]+'</p></div></li>'; }).join("");
   document.getElementById("creds").innerHTML = d.creds.map(function(x){ return '<li><b>'+x[0]+'</b><span>'+x[1]+'</span></li>'; }).join("");
-  document.getElementById("chapters").innerHTML = d.ch.map(function(c,i){ return chapterHTML(d,c,i); }).join("");
+  document.getElementById("chapters").innerHTML = chaptersHTML(d);
   var li = function(a){ return a.map(function(x){ return '<li>'+x[0]+'<span>'+x[1]+'</span></li>'; }).join(""); };
   document.getElementById("edu").innerHTML = li(d.edu);
   document.getElementById("clients").innerHTML = li(d.clients);

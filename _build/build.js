@@ -22,8 +22,8 @@ const siteJs = fs.readFileSync(path.join(ROOT_DIR, "site.js"), "utf8");
 const dataPart = siteJs.slice(0, siteJs.indexOf("function render(){"));
 const ctx = {};
 vm.createContext(ctx);
-vm.runInContext(dataPart + "\nthis.T=T; this.chapterHTML=chapterHTML; this.setLang=function(l){ lang=l; };", ctx);
-const { T, chapterHTML } = ctx;
+vm.runInContext(dataPart + "\nthis.T=T; this.chapterHTML=chapterHTML; this.chaptersHTML=chaptersHTML; this.setLang=function(l){ lang=l; };", ctx);
+const { T, chapterHTML, chaptersHTML } = ctx;
 
 const LANGS = {
   pt: {
@@ -158,7 +158,7 @@ function body(html, code) {
   const fill = {
     principles: d.pr.map((x, i) => `<li><span class="n">0${i + 1}</span><div><h3>${x[0]}</h3><p>${x[1]}</p></div></li>`).join(""),
     creds: d.creds.map((x) => `<li><b>${x[0]}</b><span>${x[1]}</span></li>`).join(""),
-    chapters: d.ch.map((c, i) => chapterHTML(d, c, i)).join(""),
+    chapters: chaptersHTML(d),
     edu: li(d.edu),
     clients: li(d.clients),
     catnums: d.catn.map(row).join(""),
@@ -230,7 +230,7 @@ function llmsSection(code) {
   const nums = (rows) => rows.map((r) => `- ${strip(r[0])} ${strip(r[1])}`).join("\n");
   out.push(`# Raquel Lemos · ${L.jobTitle}`, "", `> ${L.ogDescription}`, "");
   out.push(`- Site: ${url(code)}`, "- LinkedIn: https://www.linkedin.com/in/ofhelia/", `- ${strip(d["contact.note"])}`, "");
-  out.push(`## ${M.summary}`, "", strip(d["hero.lede"]), "", strip(d["next.summary"]), "", strip(d["about.origin"]), "");
+  out.push(`## ${M.summary}`, "", strip(d["hero.lede"]), "", strip(d["hero.now"]), "", strip(d["next.summary"]), "", strip(d["about.origin"]), "");
   out.push(`## ${M.facts}`, "", d.creds.map((c) => `- ${strip(c[0])}: ${strip(c[1])}`).join("\n"), "");
   out.push(`## ${M.exp}`, "");
   for (const c of [...d.ch].reverse()) {
