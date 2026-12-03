@@ -1,0 +1,303 @@
+# Raquel Lemos · Product and Technology Executive (CPTO)
+
+> Product and Technology executive (CPTO). Gets business and technology speaking the same language, with results the business can feel.
+
+- Site: https://ofhs.com.br/en/
+- LinkedIn: https://www.linkedin.com/in/ofhelia/
+- Based in São Paulo, open to on-site, hybrid or remote work, and to companies outside Brazil. Happy to talk in Portuguese, English or Spanish.
+
+## Summary
+
+I turn company strategy into an operation that delivers. I get business and technology speaking the same language: I take strategy to Product, Design, Engineering and Data, and bring technology back as results the business can feel.
+
+Today: co-founder of Contra, a seasonal traction studio, and building the cat & co., an AI product.
+
+I'm open to conversations about Product and Technology leadership: as CPO, VP of Product or CPTO at scale-ups and mid-sized companies, or as Head of Product at large companies. AI is not a separate department: it has already changed how teams work and is already the core of the products that matter.
+
+I started in communications in 2010, leading digital when it was still a world apart from offline. That put me in digital projects and in constant contact with technology. When the market began to separate projects from products, I realized I had been doing product for years. The move into Product and Technology was a natural one. That's a 16-year career, 9 of those years in highly complex contexts.
+
+## Key facts
+
+- CPTO: reporting to the CEO
+- 140 people: under my leadership
+- 7 areas: from Product to Engineering, Data and Delivery
+- 2 acquisitions: Handmade by Thoughtworks and Rethink by Framework
+
+## Experience
+
+### Rethink by Framework · CPTO · 2024 — Apr 2026
+
+**Seven areas, one strategy.** As CPTO, I was accountable for seven areas and 83% of the company, reporting to the CEO, and led the operation through the acquisition by Framework Digital.
+
+Challenge: Late projects, quality in question and seven areas, with about 140 people, without a strategy connecting them.
+
+What I did: I translated the CEO's vision into one strategy, standardized quality and security, brought AI into the operation through a lab that joined Design, Product and Technology, and developed the leaders who came to sustain it. On the commercial front, I brought in Swift (JBS) and Junto Seguros.
+
+- 85% on-time projects, up from 45%
+- −70% critical incidents
+- 4.5 client NPS, up from 3.0
+- +23% renewals
+- −20% operating costs
+- 100% of portfolios on margin target
+- −40% turnover
+
+Same period · 2025: The acquisition by Framework. Framework Digital bought Rethink for a strategic positioning and a presence in São Paulo. I brought the indicators, adjusted the financial and efficiency targets and ran the integration, keeping key people.
+
+Takeaway: Sustainable results come from clarity.
+
+### V3rso · Grupo Emiliano · Head of Product & Design · Thoughtworks · 2022 — 2024
+
+**A hotel designed to scale.** The digital ecosystem of Brazil's first tech boutique hotel. I led the build of the platform, designed from day one to grow with the chain. The first property opened in 2025 in Jardins, São Paulo.
+
+Challenge: Facial recognition, automation and an app on one platform that had to work in 34 cities.
+
+What I did: I acted as the CEO's advisor: I turned his hospitality vision into product decisions and made the business the criterion for technology choices, keeping CEO and team on the same page. The rule: if the guest has to think, it goes back.
+
+- 4.7★ on Google at the first property
+- R$11M technology investment
+- 34 cities in the expansion plan
+
+Same period · Thoughtworks: Head of Product and Design LATAM. I led the design and product areas, with up to 120 people on enterprise accounts in beauty, hospitality, banking and industry. At the same time, I led high-complexity projects, such as V3rso and Natura, working closely with Technology.
+
+- 120 people led
+- +10–20 p.p. client NPS
+- +50% predictability
+- −35% rework and lead time
+- +40% team engagement
+
+Takeaway: Thinking about the tenth property while building the first changes every decision.
+
+### Handmade → Thoughtworks · Head of Design and Product · Handmade · 2022 — 2023
+
+**An acquisition without losing the people.** Thoughtworks, a global technology company, acquiring Handmade, a Brazilian design consultancy.
+
+Challenge: A 55-person consultancy, 42 of them under my leadership, joining a global company, with a real culture shock. The risk was losing exactly the people who carried the knowledge and the method.
+
+What I did: I organized design and product knowledge and looked after retaining key people. At Thoughtworks, I kept leading the team, represented the design and product communities and took on complex projects, such as V3rso and Natura, to show in practice that integration was the way forward.
+
+- 80% key people retained over 2 years
+- 42 people under my leadership in the integration
+- +15% delivery efficiency
+
+Takeaway: In a merger, what you buy is the people and the way they work. Both need to arrive intact.
+
+### Santander Esfera · Lead PM, then team lead · Handmade · 2019 — 2022
+
+**From points program to subscription.** Through Handmade, I turned a passive points program into Santander Esfera's first subscription club, launched in 2020 with 4 plans, and then led the team that stayed on Esfera until 2022. The club is now the subscription pillar of an ecosystem with R$775M in net income (2023).
+
+Challenge: Deep uncertainty about what format the club should take, open benefits and a team split across two companies.
+
+What I did: I tested plan formats with customers, focused on personalization, along with the sign-up experience, brought in the pricing study and negotiated the MVP item by item.
+
+- 1st subscription club and first recurring revenue in the ecosystem
+- 2 companies in one product team, from discovery to launch
+
+Back, via Rethink · 2024: Native app and design system. When Santander wanted to replace the Esfera app with a WebView, my team built the technical and business case: cost, security, audience behavior and the value of a personalized in-app experience. I presented it to the CEO and the technology director: the app stayed native and Esfera got its own design system.
+
+Takeaway: In financial products, keeping it simple for the customer is the hardest work.
+
+### Autoglass · Strategy Unit Coordinator · 2017 — 2019
+
+**From pilot to in-house e-commerce.** I coordinated the commercial Strategy Unit and owned the digital products: I built B2C e-commerce from scratch, rebuilt the B2B channel and created the loyalty platform.
+
+Challenge: Leadership doubted it: would anyone buy a windshield online?
+
+What I did: I proposed a six-month marketplace pilot with no new hires. With the data, I made the case for our own e-commerce, and the MVP launched in 5 months.
+
+- 100% of the B2C target in year one
+- 5 months from approval to MVP
+- +16% B2B sales
+
+Takeaway: Data convinces. Narrative moves the decision.
+
+## Current projects
+
+### the cat & co.: an AI product built by hand
+
+Own project · AI at the core · in progress
+
+A preventive health app for cats where AI is the product itself: it translates the cat's signals for the owner before they become an emergency and prepares a summary for the vet, without diagnosing. Diego Aranha and I are building it ourselves, with no team, from research to product. The project became my MBA capstone: a business plan with a 5-year strategic view, to understand the cost base, technical feasibility, scale and partnerships.
+
+https://the-cat.co
+
+### Contra · Co-founder · 2025
+
+An itinerant traction studio I founded in 2025 with Diego Aranha and Marcos Vianna to sharpen the innovation decisions of founders and CEOs. With no fixed base and only a few, very specific projects a year, Contra was created to put into practice what we believe in: strategy and business-idea validation with AI as the means, reaching results with more focus and efficiency. It is also my lab for testing what I know in practice, in a seasonal format that fits alongside a full-time executive role. While at Rethink, I acted as an advisor. Afterwards, I worked hands-on across three fronts:
+- AI-native products: strategy, architecture and the choice of models and tools.
+- A critical read of where AI truly adds value, in solutions and in processes.
+- Advice to founders: value proposition, idea validation, traction, teams and scale.
+
+## Education and languages
+
+- MBA AI, Data Science & Big Data (PUCRS · 2026)
+- MBA Strategic Marketing (USP · 2016)
+- BA in Social Communication (UFES · 2010)
+- Portuguese (Native)
+- English and Spanish (Advanced)
+
+## Clients
+
+- Santander Esfera · Smiles · Gol: Loyalty and aviation
+- Google Pay · BV · Fibra · Santander: Banking and payments
+- Grupo Compass · Comgás · Compagas · Necta · Edge: Natural gas
+- Natura · Nestlé · Swift · OLX: Consumer and retail
+- Grupo Emiliano · V3rso: Hospitality
+- Junto Seguros: Surety insurance
+- Gerdau · Zenvia: Industry and technology
+
+## Contact
+
+Through LinkedIn or the contact buttons on the site.
+
+---
+
+# Raquel Lemos · Executiva de Produto e Tecnologia (CPTO)
+
+> Executiva de Produto e Tecnologia (CPTO). Faz negócio e tecnologia falarem a mesma língua, com resultado que o negócio sente.
+
+- Site: https://ofhs.com.br/
+- LinkedIn: https://www.linkedin.com/in/ofhelia/
+- São Paulo, em modelo presencial, híbrido ou remoto. Aberta também a empresas de fora do Brasil. Conversas em português, inglês ou espanhol.
+
+## Resumo
+
+Transformo a estratégia da empresa em operação que entrega. Faço negócio e tecnologia falarem a mesma língua: levo a estratégia para Produto, Design, Engenharia e Dados e trago a tecnologia de volta como resultado que o negócio sente.
+
+Hoje: cofundadora do Contra, estúdio sazonal de tração, e construindo o the cat & co., um produto de IA.
+
+Estou aberta a conversas sobre liderança de Produto e Tecnologia: como CPO, VP de Produto ou CPTO em scale-ups e empresas médias, ou como Head de Produto em grandes empresas. A IA não é uma área à parte: já mudou como os times trabalham e já é o core dos produtos que importam.
+
+Comecei na comunicação, em 2010, liderando o digital quando ele ainda era um mundo à parte do offline. Isso me colocou em projetos digitais e em contato constante com tecnologia. Quando o mercado passou a separar projeto de produto, percebi que já fazia produto havia anos. A passagem para Produto e Tecnologia foi natural. São 16 anos de carreira, 9 deles em contextos de alta complexidade.
+
+## Destaques
+
+- CPTO: reportando ao CEO
+- 140 pessoas: sob minha liderança
+- 7 áreas: de Produto a Engenharia, Dados e Delivery
+- 2 aquisições: Handmade pela Thoughtworks e Rethink pela Framework
+
+## Experiência
+
+### Rethink by Framework · CPTO · 2024 — abr. 2026
+
+**Sete áreas, uma estratégia.** Como CPTO, respondi por sete áreas e 83% da empresa, reportando ao CEO, e conduzi a operação durante a aquisição pela Framework Digital.
+
+Desafio: Projetos atrasados, qualidade em xeque e sete áreas, com cerca de 140 pessoas, sem uma estratégia que as conectasse.
+
+O que fiz: Traduzi a visão do CEO numa estratégia única, padronizei qualidade e segurança, levei IA para a operação com um lab que uniu Design, Produto e Tecnologia e formei as lideranças que passaram a sustentá-la. Na frente comercial, captei Swift (JBS) e Junto Seguros.
+
+- 85% projetos no prazo, antes 45%
+- −70% incidentes críticos
+- 4,5 NPS de clientes, antes 3,0
+- +23% em renovação
+- −20% de custos operacionais
+- 100% das carteiras na meta de margem
+- −40% de turnover
+
+Na mesma fase · 2025: A aquisição pela Framework. A Framework Digital comprou a Rethink em busca de posicionamento estratégico e presença em São Paulo. Levei os indicadores, ajustei as metas financeiras e de eficiência e executei a integração, mantendo as pessoas-chave.
+
+O que ficou: Resultado sustentável vem de clareza.
+
+### V3rso · Grupo Emiliano · Head de Produto e Design · Thoughtworks · 2022 — 2024
+
+**Um hotel pensado para escalar.** O ecossistema digital do primeiro tech boutique hotel do Brasil. Liderei a construção da plataforma, pensada desde o início para acompanhar a expansão da rede. A primeira unidade abriu em 2025, nos Jardins.
+
+Desafio: Reconhecimento facial, automação e app numa plataforma que precisava funcionar em 34 cidades.
+
+O que fiz: Atuei como advisor do CEO: traduzi a visão de hotelaria em decisões de produto e fiz do negócio o critério das escolhas de tecnologia, com CEO e time na mesma página. A regra: se o hóspede precisar pensar, volta.
+
+- 4,7★ no Google na 1ª unidade
+- R$ 11 mi de investimento em tecnologia
+- 34 cidades no plano de expansão
+
+Na mesma fase · Thoughtworks: Head de Produto e Design LATAM. Liderei as áreas de design e produto, com até 120 pessoas em contas enterprise de beleza, hospitalidade, bancos e indústria. Ao mesmo tempo, liderava projetos de alta complexidade, como V3rso e Natura, em conexão direta com Tecnologia.
+
+- 120 pessoas lideradas
+- +10–20 p.p. de NPS de clientes
+- +50% de previsibilidade
+- −35% de retrabalho e lead time
+- +40% de engajamento dos times
+
+O que ficou: Pensar na décima unidade enquanto se constrói a primeira muda todas as decisões.
+
+### Handmade → Thoughtworks · Head de Design e Produto · Handmade · 2022 — 2023
+
+**Uma aquisição sem perder as pessoas.** A aquisição da Handmade, consultoria brasileira de design, pela Thoughtworks, empresa global de tecnologia.
+
+Desafio: Uma consultoria de 55 pessoas, 42 delas sob minha liderança, entrando numa empresa global, com um choque cultural real. O risco era perder justamente quem carregava o conhecimento e o método.
+
+O que fiz: Organizei o conhecimento de design e produto e cuidei da retenção das pessoas-chave. Na Thoughtworks, mantive a liderança do time, representei as comunidades de design e produto e assumi projetos complexos, como V3rso e Natura, para mostrar na prática que o caminho era a integração.
+
+- 80% de retenção de pessoas-chave em 2 anos
+- 42 pessoas sob minha liderança na integração
+- +15% de eficiência de entrega
+
+O que ficou: Numa fusão, o que se compra são as pessoas e o jeito de trabalhar. Os dois precisam chegar inteiros.
+
+### Santander Esfera · Lead PM e líder do time · Handmade · 2019 — 2022
+
+**De programa de pontos a assinatura.** Pela Handmade, transformei um programa de pontos passivo no primeiro clube de assinatura do Santander Esfera, lançado em 2020 com 4 planos, e liderei o time que seguiu no Esfera até 2022. Hoje o clube é o pilar de assinatura de um ecossistema com R$ 775 mi de lucro (2023).
+
+Desafio: Uma grande incerteza sobre qual deveria ser o formato do clube, benefícios em aberto e um time dividido entre duas empresas.
+
+O que fiz: Testei com clientes formatos de plano, com foco em personalização, e a experiência de contratação, levei o estudo de preço e negociei o MVP item a item.
+
+- 1º clube de assinatura e primeira receita recorrente do ecossistema
+- 2 empresas num só time de produto, do discovery ao lançamento
+
+De volta, pela Rethink · 2024: App nativo e design system. Quando o Santander quis trocar o app do Esfera por um WebView, meu time construiu o estudo técnico e de negócio: custo, segurança, comportamento do público e o valor de uma experiência personalizada no app. Apresentei à CEO e ao diretor de tecnologia: o app seguiu nativo e o Esfera ganhou um design system próprio.
+
+O que ficou: Em produto financeiro, simplificar para o cliente é o trabalho mais difícil.
+
+### Autoglass · Coordenadora do Núcleo de Estratégia · 2017 — 2019
+
+**Do piloto ao e-commerce próprio.** Coordenei o Núcleo de Estratégia da área comercial e respondia pelos produtos digitais: criei do zero o e-commerce B2C, reformulei o B2B e criei a plataforma de fidelidade.
+
+Desafio: A liderança duvidava: alguém compraria um parabrisa pela internet?
+
+O que fiz: Propus seis meses de piloto em marketplaces, sem contratar. Com os dados, defendi o e-commerce próprio, e o MVP saiu em 5 meses.
+
+- 100% da meta B2C no 1º ano
+- 5 meses da aprovação ao MVP
+- +16% em vendas B2B
+
+O que ficou: Dado convence. Mas é a narrativa que move a decisão.
+
+## Projetos atuais
+
+### the cat & co.: um produto de IA feito à mão
+
+Projeto autoral · IA no core · em construção
+
+Um app de saúde preventiva para gatos em que a IA é o próprio produto: traduz os sinais do gato para o tutor antes que virem emergência e prepara um resumo para o veterinário, sem diagnosticar. Diego Aranha e eu estamos construindo a dois, sem time, da pesquisa ao produto. O projeto virou meu TCC do MBA: um plano de negócio com visão estratégica de 5 anos, para entender base de custos, viabilidade técnica, escala e parcerias.
+
+https://the-cat.co
+
+### Contra · Cofundadora · 2025
+
+Estúdio de tração itinerante que fundei em 2025 com Diego Aranha e Marcos Vianna para qualificar as decisões de inovação de fundadores e CEOs. Sem sede fixa e com poucos projetos por ano, todos muito específicos, a Contra nasceu para pôr em prática o que acreditamos: estratégia e validação de ideias de negócio com a IA como meio, para chegar ao resultado com mais foco e eficiência. É também meu laboratório para testar na prática o que sei, num formato sazonal que convive com uma posição executiva em tempo integral. Enquanto estive na Rethink, atuei como advisor. Depois, apoiei diretamente em três frentes:
+- Produtos com IA no núcleo: estratégia, arquitetura e escolha de modelos e ferramentas.
+- Leitura crítica de onde a IA de fato agrega, nas soluções e nos processos.
+- Aconselhamento a fundadores: proposta de valor, validação de ideias, tração, times e escala.
+
+## Formação e idiomas
+
+- MBA AI, Data Science & Big Data (PUCRS · 2026)
+- MBA Marketing Estratégico (USP · 2016)
+- Comunicação Social (UFES · 2010)
+- Português (Nativo)
+- Inglês e espanhol (Avançado)
+
+## Clientes
+
+- Santander Esfera · Smiles · Gol: Loyalty e aviação
+- Google Pay · BV · Fibra · Santander: Bancos e pagamentos
+- Grupo Compass · Comgás · Compagas · Necta · Edge: Gás natural
+- Natura · Nestlé · Swift · OLX: Consumo e varejo
+- Grupo Emiliano · V3rso: Hospitalidade
+- Junto Seguros: Seguro garantia
+- Gerdau · Zenvia: Indústria e tecnologia
+
+## Contato
+
+Pelo LinkedIn ou pelos botões de contato do site.

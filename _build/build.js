@@ -22,15 +22,17 @@ const siteJs = fs.readFileSync(path.join(ROOT_DIR, "site.js"), "utf8");
 const dataPart = siteJs.slice(0, siteJs.indexOf("function render(){"));
 const ctx = {};
 vm.createContext(ctx);
-vm.runInContext(dataPart + "\nthis.T=T; this.chapterHTML=chapterHTML; this.setLang=function(l){ lang=l; };", ctx);
-const { T, chapterHTML } = ctx;
+vm.runInContext(dataPart + "\nthis.T=T; this.chapterHTML=chapterHTML; this.chaptersHTML=chaptersHTML; this.setLang=function(l){ lang=l; };", ctx);
+const { T, chapterHTML, chaptersHTML } = ctx;
 
 const LANGS = {
   pt: {
     dir: "", htmlLang: "pt-BR", ogLocale: "pt_BR",
     title: "Raquel Lemos · Produto e Tecnologia",
-    description: "Raquel Lemos, executiva de Produto e Tecnologia (CPTO e CPO). Estratégia de produto, engenharia, design e IA aplicada: liderou 140 pessoas e 7 áreas, reportando ao CEO, e passou por duas aquisições.",
-    ogDescription: "Executiva de Produto e Tecnologia (CPTO e CPO). Estratégia de produto, engenharia, design e IA aplicada.",
+    description: "Raquel Lemos, executiva de Produto e Tecnologia (CPTO). Faz negócio e tecnologia falarem a mesma língua: liderou 7 áreas e 140 pessoas, reportando ao CEO. Aberta a posições de CPO, VP de Produto ou CPTO.",
+    ogDescription: "Executiva de Produto e Tecnologia (CPTO). Faz negócio e tecnologia falarem a mesma língua, com resultado que o negócio sente.",
+    knowsAbout: ["Estratégia de Produto", "Estratégia de Negócio", "Liderança de Produto e Tecnologia", "Product Operations", "Governança de Produto", "Transformação Digital", "Product Discovery", "OKRs", "Liderança de times multidisciplinares", "IA aplicada a produto", "Fusões e aquisições", "Serviços financeiros", "Programas de fidelidade", "Pagamentos", "E-commerce"],
+    mba: "MBA em AI, Data Science & Big Data",
     jobTitle: "Executiva de Produto e Tecnologia (CPTO)",
     alt: "Retrato de Raquel Lemos em preto e branco, com o batom vermelho em cor",
     ogAlt: "Retrato de Raquel Lemos",
@@ -39,8 +41,10 @@ const LANGS = {
   en: {
     dir: "en/", htmlLang: "en", ogLocale: "en_US",
     title: "Raquel Lemos · Product and Technology",
-    description: "Raquel Lemos, Product and Technology executive (CPTO and CPO). Product strategy, engineering, design and applied AI: led 140 people across 7 areas, reporting to the CEO, through two acquisitions.",
-    ogDescription: "Product and Technology executive (CPTO and CPO). Product strategy, engineering, design and applied AI.",
+    description: "Raquel Lemos, Product and Technology executive (CPTO). Gets business and technology speaking the same language: led 7 areas and 140 people, reporting to the CEO. Open to CPO, VP of Product or CPTO roles.",
+    ogDescription: "Product and Technology executive (CPTO). Gets business and technology speaking the same language, with results the business can feel.",
+    knowsAbout: ["Product Strategy", "Business Strategy", "Product and Technology Leadership", "Product Operations", "Product Governance", "Digital Transformation", "Product Discovery", "OKRs", "Cross-functional Team Leadership", "AI for Products", "Mergers and Acquisitions", "Financial Services", "Loyalty Programs", "Payments", "E-commerce"],
+    mba: "MBA in AI, Data Science & Big Data",
     jobTitle: "Product and Technology Executive (CPTO)",
     alt: "Black and white portrait of Raquel Lemos, with her red lipstick in colour",
     ogAlt: "Portrait of Raquel Lemos",
@@ -49,8 +53,10 @@ const LANGS = {
   es: {
     dir: "es/", htmlLang: "es", ogLocale: "es_ES",
     title: "Raquel Lemos · Producto y Tecnología",
-    description: "Raquel Lemos, ejecutiva de Producto y Tecnología (CPTO y CPO). Estrategia de producto, ingeniería, diseño e IA aplicada: lideró a 140 personas y 7 áreas, reportando al CEO, y pasó por dos adquisiciones.",
-    ogDescription: "Ejecutiva de Producto y Tecnología (CPTO y CPO). Estrategia de producto, ingeniería, diseño e IA aplicada.",
+    description: "Raquel Lemos, ejecutiva de Producto y Tecnología (CPTO). Hace que negocio y tecnología hablen el mismo idioma: lideró 7 áreas y 140 personas, reportando al CEO. Abierta a posiciones de CPO, VP de Producto o CPTO.",
+    ogDescription: "Ejecutiva de Producto y Tecnología (CPTO). Hace que negocio y tecnología hablen el mismo idioma, con resultados que el negocio siente.",
+    knowsAbout: ["Estrategia de Producto", "Estrategia de Negocio", "Liderazgo de Producto y Tecnología", "Product Operations", "Gobernanza de Producto", "Transformación Digital", "Product Discovery", "OKRs", "Liderazgo de equipos multidisciplinarios", "IA aplicada a producto", "Fusiones y adquisiciones", "Servicios financieros", "Programas de fidelización", "Pagos", "E-commerce"],
+    mba: "MBA en AI, Data Science & Big Data",
     jobTitle: "Ejecutiva de Producto y Tecnología (CPTO)",
     alt: "Retrato de Raquel Lemos en blanco y negro, con el labial rojo en color",
     ogAlt: "Retrato de Raquel Lemos",
@@ -88,6 +94,20 @@ function head(code) {
       description: L.ogDescription,
       address: { "@type": "PostalAddress", addressLocality: "São Paulo", addressCountry: "BR" },
       knowsLanguage: ["pt-BR", "en", "es"],
+      knowsAbout: L.knowsAbout,
+      hasOccupation: {
+        "@type": "Occupation",
+        name: L.jobTitle,
+        occupationLocation: { "@type": "City", name: "São Paulo" },
+        skills: L.knowsAbout.join(", "),
+      },
+      hasCredential: {
+        "@type": "EducationalOccupationalCredential",
+        name: L.mba,
+        credentialCategory: "degree",
+        recognizedBy: { "@type": "CollegeOrUniversity", name: "PUCRS" },
+        dateCreated: "2026",
+      },
       alumniOf: [
         { "@type": "CollegeOrUniversity", name: "PUCRS" },
         { "@type": "CollegeOrUniversity", name: "Universidade de São Paulo (USP)" },
@@ -138,7 +158,7 @@ function body(html, code) {
   const fill = {
     principles: d.pr.map((x, i) => `<li><span class="n">0${i + 1}</span><div><h3>${x[0]}</h3><p>${x[1]}</p></div></li>`).join(""),
     creds: d.creds.map((x) => `<li><b>${x[0]}</b><span>${x[1]}</span></li>`).join(""),
-    chapters: d.ch.map((c, i) => chapterHTML(d, c, i)).join(""),
+    chapters: chaptersHTML(d),
     edu: li(d.edu),
     clients: li(d.clients),
     catnums: d.catn.map(row).join(""),
@@ -195,3 +215,38 @@ ${links}
 `;
 fs.writeFileSync(path.join(ROOT_DIR, "sitemap.xml"), sitemap);
 console.log("ok sitemap.xml");
+
+// llms.txt: plain-text summary of the profile for AI agents and recruiting tools.
+// Generated from the same texts as the pages (T in site.js), in English and Portuguese. No e-mail address.
+const strip = (s) => String(s).replace(/<li>/g, "\n- ").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/\s+\n/g, "\n").trim();
+const LLM_LABELS = {
+  en: { summary: "Summary", facts: "Key facts", exp: "Experience", now: "Current projects", edu: "Education and languages", clients: "Clients", contact: "Contact", lesson: "Takeaway", prob: "Challenge", sol: "What I did",
+        contactText: "Through LinkedIn or the contact buttons on the site." },
+  pt: { summary: "Resumo", facts: "Destaques", exp: "Experiência", now: "Projetos atuais", edu: "Formação e idiomas", clients: "Clientes", contact: "Contato", lesson: "O que ficou", prob: "Desafio", sol: "O que fiz",
+        contactText: "Pelo LinkedIn ou pelos botões de contato do site." },
+};
+function llmsSection(code) {
+  const d = T[code], L = LANGS[code], M = LLM_LABELS[code], out = [];
+  const nums = (rows) => rows.map((r) => `- ${strip(r[0])} ${strip(r[1])}`).join("\n");
+  out.push(`# Raquel Lemos · ${L.jobTitle}`, "", `> ${L.ogDescription}`, "");
+  out.push(`- Site: ${url(code)}`, "- LinkedIn: https://www.linkedin.com/in/ofhelia/", `- ${strip(d["contact.note"])}`, "");
+  out.push(`## ${M.summary}`, "", strip(d["hero.lede"]), "", strip(d["hero.now"]), "", strip(d["next.summary"]), "", strip(d["about.origin"]), "");
+  out.push(`## ${M.facts}`, "", d.creds.map((c) => `- ${strip(c[0])}: ${strip(c[1])}`).join("\n"), "");
+  out.push(`## ${M.exp}`, "");
+  for (const c of [...d.ch].reverse()) {
+    out.push(`### ${strip(c.k[0])} · ${strip(c.k[1])} · ${strip(c.k[2])}`, "", `**${strip(c.t)}.** ${strip(c.s)}`, "",
+      `${M.prob}: ${strip(c.p)}`, "", `${M.sol}: ${strip(c.o)}`, "", nums(c.r));
+    if (c.sc) out.push(nums(c.sc));
+    if (c.ph) { out.push("", `${strip(c.ph.k)}: ${strip(c.ph.t)}. ${strip(c.ph.d)}`); if (c.ph.r) out.push("", nums(c.ph.r)); }
+    if (c.l) out.push("", `${M.lesson}: ${strip(c.l)}`);
+    out.push("");
+  }
+  out.push(`## ${M.now}`, "", `### ${strip(d["p1.t"])}`, "", strip(d["p1.k"]), "", strip(d["p1.d"]), "", "https://the-cat.co", "");
+  out.push(`### Contra · ${strip(d["p3.k"])}`, "", strip(d["p3.d"]), "");
+  out.push(`## ${M.edu}`, "", d.edu.map((e) => `- ${strip(e[0])} (${strip(e[1])})`).join("\n"), "");
+  out.push(`## ${M.clients}`, "", d.clients.map((e) => `- ${strip(e[0])}: ${strip(e[1])}`).join("\n"), "");
+  out.push(`## ${M.contact}`, "", M.contactText, "");
+  return out.join("\n");
+}
+fs.writeFileSync(path.join(ROOT_DIR, "llms.txt"), llmsSection("en") + "\n---\n\n" + llmsSection("pt"));
+console.log("ok llms.txt");
