@@ -28,6 +28,7 @@ pt:{
  "clients":[["Santander Esfera · Smiles · Gol","Loyalty e aviação"],["Google Pay · BV · Fibra · Santander","Bancos e pagamentos"],["Grupo Compass · Comgás · Compagas · Necta · Edge","Gás natural"],["Natura · Nestlé · Swift · OLX","Consumo e varejo"],["Grupo Emiliano · V3rso","Hospitalidade"],["Junto Seguros","Seguro garantia"],["Gerdau · Zenvia","Indústria e tecnologia"]],
  "contact.title":"Vamos <b>conversar</b><span class=\"period\">.</span>",
  "contact.send":"Enviar e-mail","contact.copy":"Copiar e-mail","contact.copied":"Copiado","contact.sel":"Selecionado · ⌘C","contact.cv":"CV · em atualização",
+ "cv.open":"Solicitar CV","cv.intro":"Meu CV traz detalhes de empresas e projetos, por isso envio sob pedido. Conte quem você é e para qual posição.","cv.name":"Nome","cv.email":"E-mail profissional","cv.company":"Empresa","cv.role":"Posição em conversa","cv.submit":"Abrir e-mail com o pedido","cv.privacy":"O pedido sai do seu próprio e-mail. Este site não guarda nenhum dado.","cv.subject":"Pedido de CV","cv.body":"Olá, Raquel. Gostaria de receber seu CV.","cv.invalid":"Preencha os campos para montar o pedido.",
  "contact.langs":"Conversas em português, inglês ou espanhol.","contact.lede":"Se você está montando ou reorganizando a liderança de Produto e Tecnologia, vou gostar de conversar.","contact.note":"São Paulo, em modelo presencial, híbrido ou remoto. Aberta também a empresas de fora do Brasil. Conversas em português, inglês ou espanhol.","contact.caption":"Raquel Lemos · São Paulo","footer":"São Paulo, Brasil",
  "ab.a":"Resumo","ab.b":"Lado a lado",
  "ch":[
@@ -58,7 +59,7 @@ pt:{
    a:["Ver o anúncio da aquisição","https://www.thoughtworks.com/pt-br/about-us/news/acquisitions/handmade"],
    l:"Numa fusão, o que se compra são as pessoas e o jeito de trabalhar. Os dois precisam chegar inteiros."},
   {side:"Capítulo 04 · V3rso",k:["V3rso · Grupo Emiliano","Head de Produto e Design · Thoughtworks","2022 — 2024"],t:"Um hotel pensado para <b>escalar</b>",
-   s:"O ecossistema digital do primeiro tech boutique hotel do Brasil. Liderei a construção da plataforma: a primeira unidade abriu em 2025, nos Jardins, e novas unidades estão em construção em Porto Alegre, Goiânia e no Parque Global (SP).",
+   s:"O ecossistema digital do primeiro tech boutique hotel do Brasil. Liderei a construção da plataforma, pensada desde o início para acompanhar a expansão da rede. A primeira unidade abriu em 2025, nos Jardins.",
    p:"Reconhecimento facial, automação e app numa plataforma que precisava funcionar em 34 cidades.",
    o:"Atuei como advisor do CEO: traduzi a visão de hotelaria em decisões de produto e fiz do negócio o critério das escolhas de tecnologia, com CEO e time na mesma página. A regra: se o hóspede precisar pensar, volta.",
    r:[["4,7★","no Google na 1ª unidade"]],
@@ -110,6 +111,7 @@ en:{
  "clients":[["Santander Esfera · Smiles · Gol","Loyalty and aviation"],["Google Pay · BV · Fibra · Santander","Banking and payments"],["Grupo Compass · Comgás · Compagas · Necta · Edge","Natural gas"],["Natura · Nestlé · Swift · OLX","Consumer and retail"],["Grupo Emiliano · V3rso","Hospitality"],["Junto Seguros","Surety insurance"],["Gerdau · Zenvia","Industry and technology"]],
  "contact.title":"Let's <b>talk</b><span class=\"period\">.</span>",
  "contact.send":"Send email","contact.copy":"Copy email","contact.copied":"Copied","contact.sel":"Selected · ⌘C","contact.cv":"CV · being updated",
+ "cv.open":"Request CV","cv.intro":"My CV includes company and project details, so I share it on request. Tell me who you are and which role you have in mind.","cv.name":"Name","cv.email":"Work email","cv.company":"Company","cv.role":"Role in discussion","cv.submit":"Open email with the request","cv.privacy":"The request is sent from your own email. This site stores no data.","cv.subject":"CV request","cv.body":"Hi Raquel, I would like to receive your CV.","cv.invalid":"Please fill in the fields to build the request.",
  "contact.langs":"Happy to talk in Portuguese, English or Spanish.","contact.lede":"If you are building or reshaping your Product and Technology leadership, I'd be glad to talk.","contact.note":"Based in São Paulo, open to on-site, hybrid or remote work, and to companies outside Brazil. Happy to talk in Portuguese, English or Spanish.","contact.caption":"Raquel Lemos · São Paulo","footer":"São Paulo, Brazil",
  "ab.a":"Summary","ab.b":"Side by side",
  "ch":[
@@ -140,7 +142,7 @@ en:{
    a:["See the acquisition announcement","https://www.thoughtworks.com/pt-br/about-us/news/acquisitions/handmade"],
    l:"In a merger, what you buy is the people and the way they work. Both need to arrive intact."},
   {side:"Chapter 04 · V3rso",k:["V3rso · Grupo Emiliano","Head of Product & Design · Thoughtworks","2022 — 2024"],t:"A hotel designed to <b>scale</b>",
-   s:"The digital ecosystem of Brazil's first tech boutique hotel. I led the build of the platform: the first property opened in 2025 in Jardins, São Paulo, and new ones are under construction in Porto Alegre, Goiânia and Parque Global (São Paulo).",
+   s:"The digital ecosystem of Brazil's first tech boutique hotel. I led the build of the platform, designed from day one to grow with the chain. The first property opened in 2025 in Jardins, São Paulo.",
    p:"Facial recognition, automation and an app on one platform that had to work in 34 cities.",
    o:"I acted as the CEO's advisor: I turned his hospitality vision into product decisions and made the business the criterion for technology choices, keeping CEO and team on the same page. The rule: if the guest has to think, it goes back.",
    r:[["4.7★","on Google at the first property"]],
@@ -192,6 +194,7 @@ es:{
  "clients":[["Santander Esfera · Smiles · Gol","Loyalty y aviación"],["Google Pay · BV · Fibra · Santander","Bancos y pagos"],["Grupo Compass · Comgás · Compagas · Necta · Edge","Gas natural"],["Natura · Nestlé · Swift · OLX","Consumo y retail"],["Grupo Emiliano · V3rso","Hotelería"],["Junto Seguros","Seguro de caución"],["Gerdau · Zenvia","Industria y tecnología"]],
  "contact.title":"<b>Hablemos</b><span class=\"period\">.</span>",
  "contact.send":"Enviar correo","contact.copy":"Copiar correo","contact.copied":"Copiado","contact.sel":"Seleccionado · ⌘C","contact.cv":"CV · en actualización",
+ "cv.open":"Solicitar CV","cv.intro":"Mi CV incluye detalles de empresas y proyectos, por eso lo envío bajo solicitud. Cuéntame quién eres y para qué posición.","cv.name":"Nombre","cv.email":"Correo profesional","cv.company":"Empresa","cv.role":"Posición en conversación","cv.submit":"Abrir correo con la solicitud","cv.privacy":"La solicitud sale de tu propio correo. Este sitio no guarda ningún dato.","cv.subject":"Solicitud de CV","cv.body":"Hola, Raquel. Me gustaría recibir tu CV.","cv.invalid":"Completa los campos para armar la solicitud.",
  "contact.langs":"Conversaciones en portugués, inglés o español.","contact.lede":"Si estás formando o reorganizando el liderazgo de Producto y Tecnología, me gustará conversar.","contact.note":"En São Paulo, en modalidad presencial, híbrida o remota. Abierta también a empresas fuera de Brasil. Conversaciones en portugués, inglés o español.","contact.caption":"Raquel Lemos · São Paulo","footer":"São Paulo, Brasil",
  "ab.a":"Resumen","ab.b":"Lado a lado",
  "ch":[
@@ -222,7 +225,7 @@ es:{
    a:["Ver el anuncio de la adquisición","https://www.thoughtworks.com/pt-br/about-us/news/acquisitions/handmade"],
    l:"En una fusión, lo que se compra son las personas y su forma de trabajar. Ambas tienen que llegar enteras."},
   {side:"Capítulo 04 · V3rso",k:["V3rso · Grupo Emiliano","Head de Producto y Diseño · Thoughtworks","2022 — 2024"],t:"Un hotel pensado para <b>escalar</b>",
-   s:"El ecosistema digital del primer tech boutique hotel de Brasil. Lideré la construcción de la plataforma: la primera unidad abrió en 2025, en Jardins, y hay nuevas unidades en construcción en Porto Alegre, Goiânia y el Parque Global (São Paulo).",
+   s:"El ecosistema digital del primer tech boutique hotel de Brasil. Lideré la construcción de la plataforma, pensada desde el inicio para acompañar la expansión de la red. La primera unidad abrió en 2025, en Jardins.",
    p:"Reconocimiento facial, automatización y app en una plataforma que debía funcionar en 34 ciudades.",
    o:"Actué como advisor del CEO: traduje su visión de hotelería en decisiones de producto e hice del negocio el criterio de las elecciones de tecnología, con CEO y equipo en la misma página. La regla: si el huésped tiene que pensar, vuelve.",
    r:[["4,7★","en Google en la 1.ª unidad"]],
@@ -385,6 +388,19 @@ if(document.fonts && document.fonts.ready) document.fonts.ready.then(fitLens);
 /* E-mail is assembled only at runtime, so it never appears as text in the page source (keeps address harvesters away) */
 function mailAddr(){ return ["ofheliaraquel","gmail.com"].join("@"); }
 document.getElementById("sendMail").addEventListener("click", function(e){ e.preventDefault(); location.href = "mailto:" + mailAddr(); });
+var cvForm = document.getElementById("cvForm");
+cvForm.addEventListener("input", function(){ document.getElementById("cvMsg").textContent = ""; });
+cvForm.addEventListener("submit", function(e){
+  e.preventDefault();
+  var d = T[lang], f = cvForm.elements, msg = document.getElementById("cvMsg");
+  if(!cvForm.checkValidity()){ msg.textContent = d["cv.invalid"]; cvForm.reportValidity(); return; }
+  msg.textContent = "";
+  var v = function(n){ return f[n].value.trim().slice(0,200); };
+  var body = d["cv.body"] + "\n\n" +
+    d["cv.name"] + ": " + v("name") + "\n" + d["cv.email"] + ": " + v("email") + "\n" +
+    d["cv.company"] + ": " + v("company") + "\n" + d["cv.role"] + ": " + v("role") + "\n";
+  location.href = "mailto:" + mailAddr() + "?subject=" + encodeURIComponent(d["cv.subject"] + " · " + v("company")) + "&body=" + encodeURIComponent(body);
+});
 document.getElementById("copyMail").addEventListener("click", function(){
   var btn = this, mail = document.getElementById("mail"), d = T[lang], addr = mailAddr();
   var reset = function(){ setTimeout(function(){ btn.textContent = d["contact.copy"]; }, 1800); };

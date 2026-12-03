@@ -45,7 +45,7 @@ Takeaway: Sustainable results come from clarity.
 
 ### V3rso · Grupo Emiliano · Head of Product & Design · Thoughtworks · 2022 — 2024
 
-**A hotel designed to scale.** The digital ecosystem of Brazil's first tech boutique hotel. I led the build of the platform: the first property opened in 2025 in Jardins, São Paulo, and new ones are under construction in Porto Alegre, Goiânia and Parque Global (São Paulo).
+**A hotel designed to scale.** The digital ecosystem of Brazil's first tech boutique hotel. I led the build of the platform, designed from day one to grow with the chain. The first property opened in 2025 in Jardins, São Paulo.
 
 Challenge: Facial recognition, automation and an app on one platform that had to work in 34 cities.
 
@@ -196,7 +196,7 @@ O que ficou: Resultado sustentável vem de clareza.
 
 ### V3rso · Grupo Emiliano · Head de Produto e Design · Thoughtworks · 2022 — 2024
 
-**Um hotel pensado para escalar.** O ecossistema digital do primeiro tech boutique hotel do Brasil. Liderei a construção da plataforma: a primeira unidade abriu em 2025, nos Jardins, e novas unidades estão em construção em Porto Alegre, Goiânia e no Parque Global (SP).
+**Um hotel pensado para escalar.** O ecossistema digital do primeiro tech boutique hotel do Brasil. Liderei a construção da plataforma, pensada desde o início para acompanhar a expansão da rede. A primeira unidade abriu em 2025, nos Jardins.
 
 Desafio: Reconhecimento facial, automação e app numa plataforma que precisava funcionar em 34 cidades.
 

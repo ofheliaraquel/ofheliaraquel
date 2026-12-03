@@ -31,3 +31,7 @@ Se pular o passo 2, o site continua mostrando o texto antigo.
 
 - `/` em português, `/en/` em inglês, `/es/` em espanhol. Cada versão tem URL própria e aparece separada nos buscadores.
 - O seletor PT/EN/ES leva para a versão escolhida e guarda a preferência. Na próxima visita à página inicial, a pessoa vai direto para o idioma que escolheu. Links diretos para `/en/` e `/es/` sempre abrem no idioma do link.
+
+## Pedido de CV
+
+O CV não fica para download. Em "Solicitar CV", na seção de contato, a pessoa informa nome, e-mail, empresa e posição; o botão abre o e-mail dela com um pedido pronto para você. Nada passa por serviço externo nem fica guardado no site.

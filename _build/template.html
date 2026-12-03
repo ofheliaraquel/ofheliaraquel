@@ -216,6 +216,23 @@ details.co .co-body a{display:inline-block;margin-top:14px;font-size:14px;letter
 .contact .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .contact .note{margin:28px 0 0;max-width:var(--measure);color:var(--faint);font-size:14px;line-height:1.6}
 .contact-lede{margin:24px 0 0;max-width:var(--measure);color:var(--soft);font-size:18px;line-height:1.6}
+/* CV on request: a link-like toggle that opens a short form; submit builds a mailto, nothing is stored */
+.cvreq{margin-top:32px;max-width:var(--measure);border-top:1px solid var(--line)}
+.cvreq summary{display:inline-flex;align-items:center;gap:10px;padding:20px 0 4px;cursor:pointer;list-style:none;font:500 12px/1 var(--font);letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.cvreq summary::-webkit-details-marker{display:none}
+.cvreq summary span:first-child{text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:6px}
+.cvreq .chev{width:7px;height:7px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+.cvreq[open] .chev{transform:rotate(-135deg) translateY(-2px)}
+.cv-intro{margin:16px 0 0;color:var(--soft);font-size:15px;line-height:1.6}
+.cv-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px;margin:24px 0 28px}
+.cv-fields label{display:flex;flex-direction:column;gap:8px;min-width:0;font-size:13px;color:var(--faint)}
+.cv-fields input{font:400 16px/1.4 var(--font);color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:8px 0;min-width:0}
+.cv-fields input:focus{outline:none;border-bottom-color:var(--ink)}
+.cv-fields input:focus-visible{outline:none;border-bottom-color:var(--navy);box-shadow:0 1px 0 var(--navy)}
+.cv-msg{margin:12px 0 0;font-size:13px;color:var(--red);min-height:0}
+.cv-msg:empty{display:none}
+.cv-privacy{margin:16px 0 0;font-size:13px;line-height:1.6;color:var(--faint)}
+@media (max-width:640px){.cv-fields{grid-template-columns:1fr}#cvForm .btn{width:100%;justify-content:center}}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-block:28px 96px;border-top:1px solid var(--line);font-size:13px;letter-spacing:.08em;color:var(--faint)}
 
 /* Responsive */
@@ -395,6 +412,21 @@ footer{border-bottom:14px solid var(--navy)}
       </div>
       <p class="mail" id="mail" hidden></p>
       <p class="note" data-i="contact.note"></p>
+      <details class="cvreq">
+        <summary><span data-i="cv.open"></span><span class="chev" aria-hidden="true"></span></summary>
+        <form id="cvForm" novalidate>
+          <p class="cv-intro" data-i="cv.intro"></p>
+          <div class="cv-fields">
+            <label><span data-i="cv.name"></span><input name="name" type="text" autocomplete="name" maxlength="200" required></label>
+            <label><span data-i="cv.email"></span><input name="email" type="email" autocomplete="email" maxlength="200" required></label>
+            <label><span data-i="cv.company"></span><input name="company" type="text" autocomplete="organization" maxlength="200" required></label>
+            <label><span data-i="cv.role"></span><input name="role" type="text" maxlength="200" required></label>
+          </div>
+          <button class="btn dark" type="submit" data-i="cv.submit"></button>
+          <p class="cv-msg" id="cvMsg" aria-live="polite"></p>
+          <p class="cv-privacy" data-i="cv.privacy"></p>
+        </form>
+      </details>
     </div>
     <figure class="lens">
       <div class="lens-photo">
