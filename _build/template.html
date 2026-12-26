@@ -300,6 +300,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
 .copan line{stroke:var(--ink);stroke-width:.5;stroke-opacity:.176;vector-effect:non-scaling-stroke}
 .hero .wrap > div{position:relative;z-index:1}
 footer{border-bottom:14px solid var(--navy)}
+/* Wide screens: the weave no longer touches the window edge, so its right side fades out too */
+@media (min-width:1241px){.copan{-webkit-mask-image:radial-gradient(ellipse 75% 60% at 82% 34%,#000 40%,transparent 100%),linear-gradient(to left,transparent 0,#000 45%);-webkit-mask-composite:source-in;mask-image:radial-gradient(ellipse 75% 60% at 82% 34%,#000 40%,transparent 100%),linear-gradient(to left,transparent 0,#000 45%);mask-composite:intersect}}
 @media (max-width:1100px){.copan{width:220px;opacity:.4}}
 @media (max-width:760px){.copan{display:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
