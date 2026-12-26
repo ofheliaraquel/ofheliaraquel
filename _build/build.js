@@ -125,7 +125,7 @@ function head(code) {
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="${url(code)}">
 ${alternates}
-<meta name="theme-color" content="#F1ECE3">
+<meta name="theme-color" content="#FFFFFF">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="${url(code)}">
 <meta property="og:site_name" content="Raquel Lemos">

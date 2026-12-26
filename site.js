@@ -333,6 +333,23 @@ document.querySelectorAll("[data-set-lang]").forEach(function(a){
 })();
 
 
+/* Hero art: an endless loop (lemniscate) woven with chords, after Gabo's string constructions and Escher's strange loops.
+   Sits in the hero's top-right corner; larger than its box, it dissolves into white at its borders. Static and decorative. */
+(function(){
+  var svg = document.querySelector(".copan"); if(!svg) return;
+  var NS = "http://www.w3.org/2000/svg", g = svg.querySelector("#weave"), lem = svg.querySelector("#lem");
+  var cx = 250, cy = 150, a = 340, N = 96, TAU = Math.PI*2, A = -30*Math.PI/180, cA = Math.cos(A), sA = Math.sin(A);
+  function P(t){ var s = Math.sin(t), c = Math.cos(t), d = 1 + s*s, x = 1.5*a*s*c/d, y = a*c/d; return [cx + x*cA - y*sA, cy + x*sA + y*cA]; }
+  var dd = ""; for(var k=0;k<=240;k++){ var p = P(k/240*TAU); dd += (k?"L":"M")+p[0].toFixed(1)+" "+p[1].toFixed(1); }
+  lem.setAttribute("d", dd+"Z");
+  for(var i=0;i<N;i++){
+    var t = i/N*TAU, u = P(t), v = P(t + Math.PI*.6), l = document.createElementNS(NS,"line");
+    l.setAttribute("x1",u[0].toFixed(1)); l.setAttribute("y1",u[1].toFixed(1));
+    l.setAttribute("x2",v[0].toFixed(1)); l.setAttribute("y2",v[1].toFixed(1));
+    g.appendChild(l);
+  }
+})();
+
 /* Portrait height follows the contact block: photo top meets "Contato", photo foot meets the last line */
 function fitLens(){
   var info = document.querySelector(".contact .wrap > div:not(.side)"), photo = document.querySelector(".lens-photo");
@@ -360,7 +377,7 @@ function fitLens(){
 }
 window.addEventListener("resize", fitLens);
 if(document.fonts && document.fonts.ready) document.fonts.ready.then(fitLens);
-/* Portrait: warm grey (CSS sepia(.25) on greyscale) everywhere except red pixels around the lips */
+/* Portrait: neutral grey everywhere except red pixels around the lips */
 (function(){
   var sharp = document.querySelector(".lens-sharp"); if(!sharp) return;
   var src = new Image();
@@ -372,8 +389,9 @@ if(document.fonts && document.fonts.ready) document.fonts.ready.then(fitLens);
       var x0 = W*.26, x1 = W*.48, y0 = H*.50, y1 = H*.63;
       for(var i=0;i<p.length;i+=4){
         var r=p[i], g=p[i+1], b=p[i+2], px=(i/4)%W, py=Math.floor(i/4/W);
-        var lips = px>x0 && px<x1 && py>y0 && py<y1 && r>90 && r>g*1.6 && r>b*1.25;
-        if(!lips){ var y = .299*r+.587*g+.114*b; p[i]=Math.min(255,y*1.088); p[i+1]=Math.min(255,y*1.051); p[i+2]=y*.984; }
+        var lips = px>x0 && px<x1 && py>y0 && py<y1 && r>110 && r>g*1.9 && r>b*1.5;
+        if(!lips){ var y = .299*r+.587*g+.114*b; p[i]=p[i+1]=p[i+2]=y; }
+        else { var m = (g+b)/2; p[i+1]=g*.85+m*.15; p[i+2]=b*.85+m*.15; }
       }
       x.putImageData(d,0,0);
       sharp.src = c.toDataURL("image/jpeg",.9); sharp.classList.add("tinted");
